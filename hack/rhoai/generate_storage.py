@@ -42,7 +42,7 @@ CONTENT_OUTPUTS = (
 # The AIPCC index the hermetic artifacts compile against. Keep in sync with
 # the Konflux PipelineRun image stream.
 AIPCC_INDEX = (
-    "https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6-EA1/cpu-ubi9/simple/"
+    "https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cpu-ubi9/simple/"
 )
 
 

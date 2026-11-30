@@ -13,6 +13,9 @@ on:
       - python/storage/konflux.rhoai.overrides
       - python/storage/konflux-hdfs.in
       - python/storage/konflux-build-deps.in
+      - python/storage/requirements.txt
+      - python/storage/requirements-build-deps.txt
+      - kserve-deps.env
       - hack/rhoai/*.py
       - .github/workflows/rhoai-artifacts-update.yml
   pull_request_target:
@@ -27,6 +30,9 @@ on:
       - python/storage/konflux.rhoai.overrides
       - python/storage/konflux-hdfs.in
       - python/storage/konflux-build-deps.in
+      - python/storage/requirements.txt
+      - python/storage/requirements-build-deps.txt
+      - kserve-deps.env
       - hack/rhoai/*.py
       - .github/workflows/rhoai-artifacts-update.yml
   pull_request:
@@ -39,6 +45,9 @@ on:
       - python/storage/konflux.rhoai.overrides
       - python/storage/konflux-hdfs.in
       - python/storage/konflux-build-deps.in
+      - python/storage/requirements.txt
+      - python/storage/requirements-build-deps.txt
+      - kserve-deps.env
       - hack/rhoai/*.py
       - .github/workflows/rhoai-artifacts-update.yml
   workflow_dispatch:

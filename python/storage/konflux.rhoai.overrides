@@ -5,10 +5,21 @@
 # the rhods-devops-infra auto-sync merges cleanly. Document each override's
 # reason and removal condition here for review. uv parses this file directly.
 #
-# hf-transfer is not onboarded to the AIPCC index. hf-xet is the onboarded
-# accelerator and supersedes hf-transfer for Hub downloads. Drop this override
-# once hf-transfer is onboarded (AIPCC-18230).
+# hf-xet supersedes hf-transfer for Hub downloads in this image.
 huggingface-hub>=0.32.0
+
+# The validator reads the #| TOML block. uv ignores it. Scope exceptions to
+# the original pyproject edge; a version deviation must allow an exact pin.
+# An owner identifies who must review the exception, not proof of approval.
+#| [[exception]]
+#| original = "huggingface-hub[hf-transfer]>=0.32.0"
+#| allow = "huggingface-hub>=0.32.0"
+#| stream = "3.6/cpu-ubi9"
+#| reason = "The storage image uses the hf-xet backend instead of the legacy hf-transfer extra."
+#| issue = "AIPCC-18230"
+#| owner = "RHOAI Model Serving"
+#| expires = 2027-03-01
+#| remove_when = "The shared Hub requirement no longer requests hf-transfer or the image restores that extra."
 
 # pyjwt needs no downstream override: the 3.6 GA AIPCC index carries
 # 2.14.x inside the shared >=2.14.0,<2.15.0 range (upstream #6437).

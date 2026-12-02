@@ -153,6 +153,8 @@ class LockTests(unittest.TestCase):
         self.assertIn("storage lock validation: FAIL", run.stdout)
         result = run.stderr
         self.assertIn("pyjwt==2.13.0: violates original bounds", result)
+        # A failure must teach the fix, not only name the broken pin.
+        self.assertIn("uv run hack/rhoai/generate_storage.py", result)
         for missing in ("aarch64", "ppc64le"):
             self.assertIn(
                 f"dulwich==1.2.14: missing compatible locked wheel for {missing}",

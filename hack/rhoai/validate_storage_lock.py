@@ -294,6 +294,14 @@ def main():
         errors = [str(exc)]
     for error in errors:
         print(f"ERROR: {error}", file=sys.stderr)
+    if errors:
+        # Diagnose the stale or invalid lock, then teach the fix: the
+        # generator's own stale hint never runs in CI, so name it here.
+        print(
+            "to refresh the committed artifacts run: "
+            "uv run hack/rhoai/generate_storage.py",
+            file=sys.stderr,
+        )
     print(f"storage lock validation: {'FAIL' if errors else 'PASS'}")
     return int(bool(errors))
 

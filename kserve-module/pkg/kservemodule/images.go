@@ -42,6 +42,14 @@ var kserveImageParamMap = map[string]string{
 	"ovms-versioning-ubi-micro":                        "RELATED_IMAGE_ODH_UBI_MICRO_IMAGE",
 }
 
+// The legacy vllm-cpu fast params below map to the stable
+// RELATED_IMAGE_ODH_VLLM_CPU_IMAGE env var. The ODH_VLLM_CPU_FAST_1/2
+// placeholder operands (which duplicated the stable digest) are being
+// removed from rhods-operator; mapping the fast params to the stable env
+// var keeps the fast cpu templates rendering with the same image as the
+// stable template, so filterFastResources excludes them from the shipped
+// resources. Without this, they would render with their params.env
+// default (quay.io/vllm/vllm:latest) and ship.
 var modelControllerImageParamMap = map[string]string{
 	"odh-model-controller":                          "RELATED_IMAGE_ODH_MODEL_CONTROLLER_IMAGE",
 	"odh-model-serving-api":                         "RELATED_IMAGE_ODH_MODEL_SERVING_API_IMAGE",
@@ -73,11 +81,11 @@ var modelControllerImageParamMap = map[string]string{
 	"vllm-spyre-image-fast-1-upstream-version":      "RELATED_IMAGE_RHAII_VLLM_SPYRE_FAST_1_IMAGE_UPSTREAM_VERSION",
 	"vllm-spyre-image-fast-2-upstream-version":      "RELATED_IMAGE_RHAII_VLLM_SPYRE_FAST_2_IMAGE_UPSTREAM_VERSION",
 	"vllm-cpu-image":                                "RELATED_IMAGE_ODH_VLLM_CPU_IMAGE",
-	"vllm-cpu-image-fast-1":                         "RELATED_IMAGE_ODH_VLLM_CPU_FAST_1_IMAGE",
-	"vllm-cpu-image-fast-2":                         "RELATED_IMAGE_ODH_VLLM_CPU_FAST_2_IMAGE",
+	"vllm-cpu-image-fast-1":                         "RELATED_IMAGE_ODH_VLLM_CPU_IMAGE",
+	"vllm-cpu-image-fast-2":                         "RELATED_IMAGE_ODH_VLLM_CPU_IMAGE",
 	"vllm-cpu-image-upstream-version":               "RELATED_IMAGE_ODH_VLLM_CPU_IMAGE_UPSTREAM_VERSION",
-	"vllm-cpu-image-fast-1-upstream-version":        "RELATED_IMAGE_ODH_VLLM_CPU_FAST_1_IMAGE_UPSTREAM_VERSION",
-	"vllm-cpu-image-fast-2-upstream-version":        "RELATED_IMAGE_ODH_VLLM_CPU_FAST_2_IMAGE_UPSTREAM_VERSION",
+	"vllm-cpu-image-fast-1-upstream-version":        "RELATED_IMAGE_ODH_VLLM_CPU_IMAGE_UPSTREAM_VERSION",
+	"vllm-cpu-image-fast-2-upstream-version":        "RELATED_IMAGE_ODH_VLLM_CPU_IMAGE_UPSTREAM_VERSION",
 	"vllm-cpu-x86-image":                            "RELATED_IMAGE_RHAII_VLLM_CPU_IMAGE",
 	"vllm-cpu-x86-image-fast-1":                     "RELATED_IMAGE_RHAII_VLLM_CPU_FAST_1_IMAGE",
 	"vllm-cpu-x86-image-fast-2":                     "RELATED_IMAGE_RHAII_VLLM_CPU_FAST_2_IMAGE",

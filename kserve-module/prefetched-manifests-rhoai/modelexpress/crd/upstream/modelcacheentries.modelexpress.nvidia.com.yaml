@@ -8,7 +8,6 @@ metadata:
 spec:
   group: modelexpress.nvidia.com
   names:
-    categories: []
     kind: ModelCacheEntry
     plural: modelcacheentries
     shortNames:
@@ -46,7 +45,10 @@ spec:
             description: ModelCacheEntry spec - desired state. One CR per cached model.
             properties:
               modelName:
-                description: Full model name (e.g., `meta-llama/Llama-3.1-70B`). Preserved in spec so operators can recover the original name even when the CR's metadata.name is a sanitized/hashed form.
+                description: |-
+                  Full model name (e.g., `meta-llama/Llama-3.1-70B`). Preserved in spec so
+                  operators can recover the original name even when the CR's metadata.name is a
+                  sanitized/hashed form.
                 type: string
               provider:
                 description: Provider string — `"HuggingFace"`, `"Ngc"`, `"Gcs"`, or `"S3"`.
@@ -79,7 +81,9 @@ spec:
                 nullable: true
                 type: string
               leaseExpiresAt:
-                description: Owner-generated RFC3339 heartbeat deadline. Observers use changes in this value to measure liveness locally instead of comparing clocks across replicas.
+                description: |-
+                  Owner-generated RFC3339 heartbeat deadline. Observers use changes in this value
+                  to measure liveness locally instead of comparing clocks across replicas.
                 format: date-time
                 nullable: true
                 type: string
@@ -89,7 +93,9 @@ spec:
                 type: string
               phase:
                 default: ''
-                description: One of `"Downloading"`, `"Downloaded"`, `"Error"`. Empty string on freshly-created records that haven't yet received a status patch.
+                description: |-
+                  One of `"Downloading"`, `"Downloaded"`, `"Error"`. Empty string on freshly-created
+                  records that haven't yet received a status patch.
                 enum:
                 - ''
                 - Downloading

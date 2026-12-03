@@ -8,7 +8,6 @@ metadata:
 spec:
   group: modelexpress.nvidia.com
   names:
-    categories: []
     kind: ModelMetadata
     plural: modelmetadatas
     shortNames:
@@ -136,7 +135,9 @@ spec:
                         minimum: 0.0
                         type: integer
                       totalSize:
-                        description: Total artifact bytes across all manifest files. Kubernetes OpenAPI exposes this as int64; the backend converts to/from the proto uint64.
+                        description: |-
+                          Total artifact bytes across all manifest files. Kubernetes OpenAPI
+                          exposes this as int64; the backend converts to/from the proto uint64.
                         format: int64
                         minimum: 0.0
                         type: integer
@@ -152,6 +153,7 @@ spec:
                     - nixl
                     - transfer_engine
                     - none
+                    - null
                     nullable: true
                     type: string
                   metadataEndpoint:
@@ -166,7 +168,12 @@ spec:
                     description: |-
                       Source-published busyness in [0, 1] (default: RDMA NIC utilization).
 
-                      `None` must serialize as an explicit `null`, not be skipped: both status writes go out as a JSON merge patch, where an omitted key means "leave unchanged" and `null` means "delete". Skipping it would let the field go `None -> Some` but never back, so a worker the reaper marks Stale with no reading would keep advertising its last load. The CRD schema declares the field `nullable` so the API server accepts the null.
+                      `None` must serialize as an explicit `null`, not be skipped: both status
+                      writes go out as a JSON merge patch, where an omitted key means "leave
+                      unchanged" and `null` means "delete". Skipping it would let the field go
+                      `None -> Some` but never back, so a worker the reaper marks Stale with no
+                      reading would keep advertising its last load. The CRD schema declares the
+                      field `nullable` so the API server accepts the null.
                     format: float
                     nullable: true
                     type: number

@@ -113,10 +113,11 @@ boto3==1.43.108 \
     #   autogluon-common
     #   autogluon-core
     #   kserve-storage
-botocore==1.43.108 \
-    --hash=sha256:9959bc2d0565b49855bd2d15f5be86bab9750a0a19376afe06a304e4e641f18b
+botocore==1.43.127 \
+    --hash=sha256:81b64e60d362d4c9d57a1c56d4de1867e0afcbebe57b61198a65336d760e6511
     # via
     #   boto3
+    #   kserve-storage
     #   s3transfer
 catalogue==2.0.10 \
     --hash=sha256:628ed6b11534cf2c39a6ff77d6db136727c8c048a17d6285272d3ac3f9f8b038
@@ -124,8 +125,8 @@ catalogue==2.0.10 \
     #   spacy
     #   srsly
     #   thinc
-certifi==2026.7.22 \
-    --hash=sha256:e5fe15bb588e1de8f8caef013fbcf10c5e61c7f2a96ecba518df6c4d9acbdd7b
+certifi==2026.11.20 \
+    --hash=sha256:d5fce327220d9254c16d7d87f51c62f5a4e4a89bc99a199b087837179ca907f8
     # via
     #   httpcore
     #   httpx
@@ -217,11 +218,11 @@ cymem==2.0.13 \
 deprecation==2.1.0 \
     --hash=sha256:cbc05d9d28d40a0cab7c2928a09c24b25b7a67935404050aae5975363589f7a1
     # via cloudevents
-dulwich==1.2.17 \
-    --hash=sha256:07dfbbe056f75af3bf76e71349cefd013dd17c8a3b59b7db8fbfa3fc2b5e9da5 \
-    --hash=sha256:78732193ad76110a1c1bb327c4c7d6f0706fa15fd731fa86b1990338c27d24e6 \
-    --hash=sha256:ac4b0cf2ef9f174877d261e8ace8b51ca1381baf0fcec6be6d36f09fbfa4f9c4 \
-    --hash=sha256:e18eb7428f18497cfb1edd5e791c2ed7326d6ce74edc678987aabd935154d357
+dulwich==1.2.22 \
+    --hash=sha256:02a9000ed8edba4986c4925239c1e36495c0615083c10cdf0edae331904714a8 \
+    --hash=sha256:263d32c501e7a52d2dc62b50412f5927df91ea98603823f432fc291ac41b47cc \
+    --hash=sha256:41585cedc64854d07aa08956d8a2a5ee33a123e6c0379f927a560fb50bd30145 \
+    --hash=sha256:9b4b51a624db02a2e8679edc567e9e3923e52937e7446af6b69e4dc868d96399
     # via kserve-storage
 durationpy==0.11 \
     --hash=sha256:71c662845428c8f6e7ba2668b76fc77eba9ad5c13cdeb125d2c09fffb9a0260b
@@ -256,10 +257,11 @@ fastprogress==1.1.6 \
 fasttransform==0.0.5 \
     --hash=sha256:1da1d88d60943160278a902d7ca4293709847b8094bcd365e571105ce2b22b2b
     # via fastai
-filelock==4.0.12 \
-    --hash=sha256:cb994f9254db6ac0479671eaaad6a74a0fff151cf79910ec73789a1b17a4234b
+filelock==3.20.3 \
+    --hash=sha256:a875719023d438f264585bfd879d137186ff5451b25454ceede93badcea9b70c
     # via
     #   huggingface-hub
+    #   kserve-storage
     #   modelscope-hub
     #   torch
 fonttools==4.66.1 \
@@ -742,9 +744,13 @@ peft==0.19.1 \
     # via autogluon-timeseries
 pillow==12.3.0 \
     --hash=sha256:1a0a9514845420416a5639546ec99f12047e71608aa97a91f89546327bed17ef \
+    --hash=sha256:5eac6ae1d98c264726bca4bbd7d77adb8e47ab544151017c2d4d60f8e7672a95 \
     --hash=sha256:92abc4f847f9f2f6fccd2f19567589ce8c7200b3f4751d1e1d66f21287086e1b \
     --hash=sha256:ac494d6d751d8e14603d1b7529c74e6ab924718e9acb6d03bdf18ce419ceb717 \
-    --hash=sha256:c945f479bc2de2c2329bd78e6ee8b730843f8148f1534f791e5990d7b3f1e308
+    --hash=sha256:bac1562cf630a1536c820f15032b7db631a2932bfbc8858bc7767ccbb8c3a7b1 \
+    --hash=sha256:c683875df24fbaca831f6476b70b055bbc56416f09c069f7156adf3480bb15a6 \
+    --hash=sha256:c945f479bc2de2c2329bd78e6ee8b730843f8148f1534f791e5990d7b3f1e308 \
+    --hash=sha256:d2bd9eeb6c55e794096ff08b1a8f0d41e989c2a095b43107b7bd72fce076b75f
     # via
     #   fastai
     #   kserve
@@ -812,8 +818,8 @@ pyarrow==24.0.0 \
     # via
     #   autogluon-common
     #   triad
-pyasn1==0.6.4 \
-    --hash=sha256:0f3a354d4507457cdf2d74898feecc959e6d1d040d8afda77fb1857de742eb88
+pyasn1==0.6.5 \
+    --hash=sha256:6735be94c6591189cbead6ddc345236ef88f212e062941f4394382b56370058b
     # via
     #   kserve
     #   kserve-storage
@@ -1088,10 +1094,14 @@ toolz==0.12.1 \
     --hash=sha256:1263f66865fc9b7c5522819636e51ae21ca11e3f5a51f5890b2fe3a1ba3caf75
     # via gluonts
 torch==2.13.0 \
+    --hash=sha256:0a800a88ba09ddd2e842e07ad02820ebf30e84354e3b155f4a1d40a5781d01c9 \
+    --hash=sha256:142fde61ca627e27cd208e446b9291cfbcc2ff19046ffc592f932f7f52b6a2d8 \
     --hash=sha256:2a04ad8ab85fbeeac8463915f8e070949a9f98bd7630601af8b6955ee1fe0f4d \
     --hash=sha256:71282ac1697262d0ae57dbc9b3877d1dfe783414fe38a6b19a8e334927fa9692 \
     --hash=sha256:8a6ea722d77aecdcb3af8daf3d505419160281c81524fd0599dac13bdfa9a0d1 \
     --hash=sha256:97ce14be01501f66257b84875af54124a510869d742163c2cb66e7fdc3bd2bd5 \
+    --hash=sha256:a7eb5e5bafabb228b2eae3bfa9eff784736455dd88ef098d32c2b1a9ec57753f \
+    --hash=sha256:cbf44ac2b35a23a91a3e1355b38d73c7e7dd5a0b929869acfb200770ed381ccb \
     --hash=sha256:cfc35cf3b57b501b890a838bcdc7b7324195e047e92488f1faf9a8c8cbd402a7
     # via
     #   accelerate

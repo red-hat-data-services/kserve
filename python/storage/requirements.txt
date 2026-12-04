@@ -90,11 +90,11 @@ decorator==5.3.1 \
 docopt==0.6.2 \
     --hash=sha256:223ae6b7c3768b4ad5693de2918cca9371c6bea32ded0a780204210d8c316ed4
     # via hdfs
-dulwich==1.2.12 \
-    --hash=sha256:28c6dab1a910ddcd1bcb75c23d28be2ac8c7ac5108b03928c5bc77993ddb6ceb \
-    --hash=sha256:6724dfea4cb7c632a9eb115546a5bcd7d43b4bc33c79e1a8a18d92c8d1eee50b \
-    --hash=sha256:ade10930a4a6e6b7f15cc9164712e9dccef9ca8f7b5542b3f04e0401d2ffb84f \
-    --hash=sha256:c5cd2ec6f8bdef79109251536ed5ccc8ba49b31e78fc0273001e154299c797c0
+dulwich==1.2.22 \
+    --hash=sha256:02a9000ed8edba4986c4925239c1e36495c0615083c10cdf0edae331904714a8 \
+    --hash=sha256:263d32c501e7a52d2dc62b50412f5927df91ea98603823f432fc291ac41b47cc \
+    --hash=sha256:41585cedc64854d07aa08956d8a2a5ee33a123e6c0379f927a560fb50bd30145 \
+    --hash=sha256:9b4b51a624db02a2e8679edc567e9e3923e52937e7446af6b69e4dc868d96399
     # via kserve-storage (pyproject.toml)
 filelock==3.20.3 \
     --hash=sha256:a875719023d438f264585bfd879d137186ff5451b25454ceede93badcea9b70c

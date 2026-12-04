@@ -221,11 +221,11 @@ cymem==2.0.13 \
 deprecation==2.1.0 \
     --hash=sha256:337b05e2af07ef5fba9e4fa4219fb3d549dde2985eaff6fd70aefa02c32c498e
     # via cloudevents
-dulwich==1.2.11 \
-    --hash=sha256:068e33ad21744f6e8c0ae5e9af77064df533db80696f785fd3eb7ab972fe53bb \
-    --hash=sha256:10d04a141204c8401111f47233d142129ed7069ec7fdc5fa8a49bd99cdd2c1fa \
-    --hash=sha256:22d31adc00d3f9844a68d3be0d359038d08d1021e2f8bdecd117cf009c7d7a35 \
-    --hash=sha256:dcab74e6fb1faf481cfe1578afc4b24f5aed6d605761feb99cc570fe5b158080
+dulwich==1.2.22 \
+    --hash=sha256:7574ddda168c6e2781939f864c1471b685858886e90980a4862a8cd1aca65a03 \
+    --hash=sha256:a5cf168224d16046be7d734762b9bfad5d7e4fa817c584169b13ce43d83c0bc4 \
+    --hash=sha256:d457cc795c959289eb7c2e526ff6ddb73b5cc6b60a365ca0485d5f2f2a09c44f \
+    --hash=sha256:f6364382b9d803eebd75ff42013638fd92e574f572fe017529a2fad19cec0eed
     # via kserve-storage
 durationpy==0.10 \
     --hash=sha256:7f09ea3ef8ceecbade4314c9dd1e9269e77bde08f3569802ae1606d6f6775efa

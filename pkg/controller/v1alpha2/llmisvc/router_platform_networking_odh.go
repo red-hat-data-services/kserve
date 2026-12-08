@@ -22,9 +22,11 @@ import (
 	"context"
 	"fmt"
 	"slices"
+	"time"
 
 	"github.com/google/go-cmp/cmp"
 	"google.golang.org/protobuf/testing/protocmp"
+	"google.golang.org/protobuf/types/known/durationpb"
 	"google.golang.org/protobuf/types/known/wrapperspb"
 	istionetworking "istio.io/api/networking/v1alpha3"
 	istioapi "istio.io/client-go/pkg/apis/networking/v1"
@@ -192,6 +194,7 @@ func (r *LLMISVCReconciler) expectedIstioDestinationRuleForScheduler(ctx context
 		},
 		Spec: istionetworking.DestinationRule{
 			TrafficPolicy: &istionetworking.TrafficPolicy{
+				OutlierDetection: newSchedulerOutlierDetection(true),
 				Tls: &istionetworking.ClientTLSSettings{
 					Mode: istionetworking.ClientTLSSettings_SIMPLE,
 					// The scheduler doesn't support watching and auto-reloading certificates yet.
@@ -206,23 +209,73 @@ func (r *LLMISVCReconciler) expectedIstioDestinationRuleForScheduler(ctx context
 
 	if llmSvc.Spec.Router != nil && llmSvc.Spec.Router.Scheduler != nil {
 		name := llmSvc.Spec.Router.EPPServiceName(llmSvc)
+
+		var pool *igwapi.InferencePool
 		if llmSvc.Spec.Router.Scheduler.Pool.HasRef() {
-			pool, err := r.getInferencePool(ctx, llmSvc)
+			p, err := r.getInferencePool(ctx, llmSvc)
 			if err != nil {
 				return nil, err
 			}
+			pool = p
 			if pool != nil && pool.Spec.EndpointPickerRef.Name != "" {
 				name = string(pool.Spec.EndpointPickerRef.Name)
 			}
 		}
+
 		hostname := network.GetServiceHostname(name, llmSvc.GetNamespace())
 		dr.Spec.Host = hostname
 		dr.Spec.TrafficPolicy.Tls.Sni = hostname
+		dr.Spec.TrafficPolicy.OutlierDetection = newSchedulerOutlierDetection(schedulerFailOpen(llmSvc, pool))
 	}
 
 	log.FromContext(ctx).V(2).Info("Expected destination rule for scheduler", "destinationrule", dr)
 
 	return dr, nil
+}
+
+// newSchedulerOutlierDetection returns the outlier detection policy applied to
+// the scheduler DestinationRule, which configures the cluster carrying the
+// gateway's ext_proc calls to the endpoint picker (EPP). When an EPP pod is
+// terminated abruptly it stays in the endpoint list until kubelet removes it,
+// and Envoy keeps opening ext_proc streams to it; the removal turns those into
+// fast, local failures. A dead gRPC endpoint produces no HTTP response, so
+// failures are attributed as local-origin.
+//
+// maxEjectionPercent depends on the pool's failure mode: FailOpen pools set 100
+// so a single-replica EPP is ejected entirely (the gateway then skips the
+// scheduler); FailClose pools cap at 50 to avoid ejecting the sole endpoint,
+// which would reject every request for the ejection window.
+func newSchedulerOutlierDetection(failOpen bool) *istionetworking.OutlierDetection {
+	maxEjectionPercent := int32(50)
+	if failOpen {
+		maxEjectionPercent = 100
+	}
+	return &istionetworking.OutlierDetection{
+		Interval:                       durationpb.New(5 * time.Second),
+		BaseEjectionTime:               durationpb.New(10 * time.Second),
+		Consecutive_5XxErrors:          wrapperspb.UInt32(5),
+		ConsecutiveLocalOriginFailures: wrapperspb.UInt32(1),
+		SplitExternalLocalOriginErrors: true,
+		MaxEjectionPercent:             maxEjectionPercent,
+	}
+}
+
+// schedulerFailOpen reports whether the scheduler's InferencePool fails open.
+// For inline pools the value comes from the merged spec; for referenced pools
+// it comes from the pool object (FailClose by CRD default). When no pool
+// information is available it matches the kserve-config-llm-scheduler preset
+// (FailOpen).
+func schedulerFailOpen(llmSvc *v1alpha2.LLMInferenceService, pool *igwapi.InferencePool) bool {
+	if llmSvc.Spec.Router == nil || llmSvc.Spec.Router.Scheduler == nil {
+		return true
+	}
+	if pool != nil {
+		return pool.Spec.EndpointPickerRef.FailureMode == igwapi.EndpointPickerFailOpen
+	}
+	if llmSvc.Spec.Router.Scheduler.Pool != nil && llmSvc.Spec.Router.Scheduler.Pool.Spec != nil {
+		return llmSvc.Spec.Router.Scheduler.Pool.Spec.EndpointPickerRef.FailureMode == igwapi.EndpointPickerFailOpen
+	}
+	return true
 }
 
 func (r *LLMISVCReconciler) expectedIstioDestinationRuleForShadowService(ctx context.Context, llmSvc *v1alpha2.LLMInferenceService) (*istioapi.DestinationRule, error) {

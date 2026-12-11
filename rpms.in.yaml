@@ -5,17 +5,17 @@ arches:
   - s390x
 contentOrigin:
   repos:
-  - repoid: ubi-9-for-$basearch-baseos-rpms
-    baseurl: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/$basearch/baseos/os
+  - repoid: ubi-10-for-$basearch-baseos-rpms
+    baseurl: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/$basearch/baseos/os
 
-  - repoid: ubi-9-for-$basearch-baseos-source-rpms
-    baseurl: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/$basearch/baseos/source/SRPMS
+  - repoid: ubi-10-for-$basearch-baseos-source-rpms
+    baseurl: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/$basearch/baseos/source/SRPMS
 
-  - repoid: ubi-9-for-$basearch-appstream-rpms
-    baseurl: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/$basearch/appstream/os
+  - repoid: ubi-10-for-$basearch-appstream-rpms
+    baseurl: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/$basearch/appstream/os
 
-  - repoid: ubi-9-for-$basearch-appstream-source-rpms
-    baseurl: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/$basearch/appstream/source/SRPMS
+  - repoid: ubi-10-for-$basearch-appstream-source-rpms
+    baseurl: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/$basearch/appstream/source/SRPMS
 
 packages:
   - shadow-utils #most kserve components need this
@@ -24,7 +24,8 @@ packages:
   - python3.12 # AIPCC wheels are cp312
   - python3.12-pip
   - krb5-libs # runtime libkrb5/libgssapi for the HDFS Kerberos backend (python gssapi/krb5 wheels)
+  - pam-libs # needed by shadown-utils
 context:
   containerfile:
     file: Dockerfiles/controller.Dockerfile.konflux
-    imagePattern: ubi9/ubi-minimal
+    imagePattern: ubi10/ubi-minimal

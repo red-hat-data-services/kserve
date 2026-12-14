@@ -4,437 +4,673 @@ lockfileVendor: redhat
 arches:
 - arch: aarch64
   packages:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/l/libnsl2-2.0.0-1.el9.aarch64.rpm
-    repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 32849
-    checksum: sha256:5b38c8b55dbfc549271617e132d2d98ceaa9ca30711f73edd8b39a6af689de27
-    name: libnsl2
-    evr: 2.0.0-1.el9
-    sourcerpm: libnsl2-2.0.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/m/mpdecimal-2.5.1-3.el9.aarch64.rpm
-    repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 92062
-    checksum: sha256:6bdb76d4bb510b0e435698a46a09d0849fb07b2f53c00239e8989d8f141d1d14
-    name: mpdecimal
-    evr: 2.5.1-3.el9
-    sourcerpm: mpdecimal-2.5.1-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/python3.12-3.12.15-1.el9_8.aarch64.rpm
-    repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 32621
-    checksum: sha256:9097113ea007073e718b55da7ea5d33f5ee5ce0e5f7b0b04beb706872d5968a4
-    name: python3.12
-    evr: 3.12.15-1.el9_8
-    sourcerpm: python3.12-3.12.15-1.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/python3.12-libs-3.12.15-1.el9_8.aarch64.rpm
-    repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 10154341
-    checksum: sha256:f0b73d057827f2380f50f3bc9459298cc103da8b333eefc5cacd3865087b4ee1
-    name: python3.12-libs
-    evr: 3.12.15-1.el9_8
-    sourcerpm: python3.12-3.12.15-1.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/python3.12-pip-23.2.1-5.el9.noarch.rpm
-    repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 3370313
-    checksum: sha256:7abdc28c07f4286ef1da5a5033266f89b7aed4d61cb13b9fec3cfa7576ed6fde
-    name: python3.12-pip
-    evr: 23.2.1-5.el9
-    sourcerpm: python3.12-pip-23.2.1-5.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/python3.12-pip-wheel-23.2.1-5.el9.noarch.rpm
-    repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 1527128
-    checksum: sha256:b3271e01edab5152b4f62515faca4c171fb842b4e871f7d30651a076de621b0e
-    name: python3.12-pip-wheel
-    evr: 23.2.1-5.el9
-    sourcerpm: python3.12-pip-23.2.1-5.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/p/python3.12-setuptools-68.2.2-5.el9_6.noarch.rpm
-    repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 1654905
-    checksum: sha256:6a7ea24faa6a5f2686b5e5b103a09f63b929b9bef70f1392dfea4ec5ef57c819
-    name: python3.12-setuptools
-    evr: 68.2.2-5.el9_6
-    sourcerpm: python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/e/expat-2.5.0-9.el9_9.4.aarch64.rpm
-    repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 123156
-    checksum: sha256:bcaa948dd26957b4633325ad07beae7074cceab75ad9f1ff664c244ecb40ca78
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/python-unversioned-command-3.12.16-3.el10_3.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 17464
+    checksum: sha256:6971746124cfa107a7e167fba0680020c805f4ba008e1ca791813f22d9eaa2d7
+    name: python-unversioned-command
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/appstream/os/Packages/p/python3-pip-23.3.2-11.el10_2.noarch.rpm
+    repoid: ubi-10-for-aarch64-appstream-rpms
+    size: 3397397
+    checksum: sha256:9ec169d6dbee7913aed17a167c46d72106299b3311c21f4f6408cc8d3404b026
+    name: python3-pip
+    evr: 23.3.2-11.el10_2
+    sourcerpm: python-pip-23.3.2-11.el10_2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/e/expat-2.7.3-2.el10_3.8.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 129985
+    checksum: sha256:cf0fe8dbae89e5e61df5b601bf0bb930f5039ac59adc7cf950c10bff5aaba016
     name: expat
-    evr: 2.5.0-9.el9_9.4
-    sourcerpm: expat-2.5.0-9.el9_9.4.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/l/libtirpc-1.3.3-9.el9.aarch64.rpm
-    repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 98735
-    checksum: sha256:591a92387f21db11cb3607f566f95e1f4afe581428eec00f99539925560e1913
-    name: libtirpc
-    evr: 1.3.3-9.el9
-    sourcerpm: libtirpc-1.3.3-9.el9.src.rpm
+    evr: 2.7.3-2.el10_3.8
+    sourcerpm: expat-2.7.3-2.el10_3.8.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/g/gdbm-libs-1.23-12.el10_0.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 61230
+    checksum: sha256:afb42788b667ab88b159ce07f1b67bdb6105da737c449ce50c9051342ec10e0a
+    name: gdbm-libs
+    evr: 1:1.23-12.el10_0
+    sourcerpm: gdbm-1.23-12.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/l/libselinux-3.11-2.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 106672
+    checksum: sha256:e62a3a0ad4bef2517e51130c6e5a9ca684ac041636b52ea5d9cfec34384b44ea
+    name: libselinux
+    evr: 3.11-2.el10
+    sourcerpm: libselinux-3.11-2.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/l/libsemanage-3.11-1.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 128157
+    checksum: sha256:22be0f1ed9479653166b8eec16c0323e0f03554ace7585a66fbbf0cb79a00cab
+    name: libsemanage
+    evr: 3.11-1.el10
+    sourcerpm: libsemanage-3.11-1.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/l/libsepol-3.11-2.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 347674
+    checksum: sha256:c62c2bbc4dee727dffc20b1ff851bbf6f46438f5e29bb44b84f5bf8389d7d736
+    name: libsepol
+    evr: 3.11-2.el10
+    sourcerpm: libsepol-3.11-2.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/l/libxcrypt-4.4.36-10.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 130795
+    checksum: sha256:53c75977f33b6d2012c8a1b7b4609f58e1d56cf2dcd8e1bdc7e455ce5d772a32
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+    sourcerpm: libxcrypt-4.4.36-10.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/m/mpdecimal-2.5.1-12.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 93297
+    checksum: sha256:905714f044ef591f654e923523aafd27521aac714de124ccc094dc846dc294ec
+    name: mpdecimal
+    evr: 2.5.1-12.el10
+    sourcerpm: mpdecimal-2.5.1-12.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/p/python3-3.12.16-3.el10_3.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 35172
+    checksum: sha256:a9226e1cdf981b4bae15f27517fbf5c6c3dbfae73eddab20e02ef16bfb51af81
+    name: python3
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/p/python3-libs-3.12.16-3.el10_3.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 9758062
+    checksum: sha256:aaa69a69377be532b3a8bd48407f721b824fe3f35481ef38a3e0ff9274002789
+    name: python3-libs
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/p/python3-pip-wheel-23.3.2-11.el10_2.noarch.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 1549827
+    checksum: sha256:7793efe2d3c655a180c730e388e1bbb714d653275c4d8f9791063321d1be72fe
+    name: python3-pip-wheel
+    evr: 23.3.2-11.el10_2
+    sourcerpm: python-pip-23.3.2-11.el10_2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10.aarch64.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 1417152
+    checksum: sha256:7e537bddd8e2baea23d876ef8d865e6696358d9484806f8f7764bad1e0c2b934
+    name: shadow-utils
+    evr: 2:4.15.0-13.el10
+    sourcerpm: shadow-utils-4.15.0-13.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/os/Packages/t/tzdata-2026f-1.el10_3.noarch.rpm
+    repoid: ubi-10-for-aarch64-baseos-rpms
+    size: 937316
+    checksum: sha256:c5af67d46426543b972c8c14e2272deedf8cfa859bb9f97497fce02d87268fd6
+    name: tzdata
+    evr: 2026f-1.el10_3
+    sourcerpm: tzdata-2026f-1.el10_3.src.rpm
   source:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/source/SRPMS/Packages/l/libnsl2-2.0.0-1.el9.src.rpm
-    repoid: ubi-9-for-aarch64-appstream-source-rpms
-    size: 56885
-    checksum: sha256:28fda2510dfa3d80c6f227354c3e917a104374e97566419e71ef5e246887c4e2
-    name: libnsl2
-    evr: 2.0.0-1.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/source/SRPMS/Packages/m/mpdecimal-2.5.1-3.el9.src.rpm
-    repoid: ubi-9-for-aarch64-appstream-source-rpms
-    size: 3334137
-    checksum: sha256:2f5ece89d6a8d892816f386462d8be291ad83f1500b4c4b3655dcc7ed5192c0d
-    name: mpdecimal
-    evr: 2.5.1-3.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/source/SRPMS/Packages/p/python3.12-3.12.15-1.el9_8.src.rpm
-    repoid: ubi-9-for-aarch64-appstream-source-rpms
-    size: 20904561
-    checksum: sha256:8a3db1154cbfe206ac68b31268348da6039522d09be22520dd94207417146ebd
-    name: python3.12
-    evr: 3.12.15-1.el9_8
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/source/SRPMS/Packages/p/python3.12-pip-23.2.1-5.el9.src.rpm
-    repoid: ubi-9-for-aarch64-appstream-source-rpms
-    size: 9384965
-    checksum: sha256:531550a86dfbc5454ec925dbb8417ac3269e1ed4083a5af2a58d7501d730e430
-    name: python3.12-pip
-    evr: 23.2.1-5.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/source/SRPMS/Packages/p/python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-    repoid: ubi-9-for-aarch64-appstream-source-rpms
-    size: 2219637
-    checksum: sha256:8c42914fd3691cee14049a40d523a9ff1ebcd8fbf9e74b801b94f0f422ddb064
-    name: python3.12-setuptools
-    evr: 68.2.2-5.el9_6
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/e/expat-2.5.0-9.el9_9.4.src.rpm
-    repoid: ubi-9-for-aarch64-baseos-source-rpms
-    size: 8414151
-    checksum: sha256:c461966c67935df3c01d4755d76b9b9ff8894936aaf99000716976ffad14acda
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/e/expat-2.7.3-2.el10_3.8.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 908065
+    checksum: sha256:a0549adbc7a67fb794b90da08ad568e9dd85c9f94ea0def17e8321662a8d267b
     name: expat
-    evr: 2.5.0-9.el9_9.4
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/l/libtirpc-1.3.3-9.el9.src.rpm
-    repoid: ubi-9-for-aarch64-baseos-source-rpms
-    size: 589716
-    checksum: sha256:95d684042f4c5f63ac57923639fd1e7d6d278766b4ee99feb24baa5567fe4b7e
-    name: libtirpc
-    evr: 1.3.3-9.el9
+    evr: 2.7.3-2.el10_3.8
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/g/gdbm-1.23-12.el10_0.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 1155510
+    checksum: sha256:fbb507a42a8edb9d0d0cbc7ec394d1fe7bb7c2f0456b98ce4fb5fa20036b3cbc
+    name: gdbm
+    evr: 1:1.23-12.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/l/libselinux-3.11-2.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 411772
+    checksum: sha256:623aeca2de002fe7b4442c0af5dbac863d714b90729f74b67685684601be89ee
+    name: libselinux
+    evr: 3.11-2.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/l/libsemanage-3.11-1.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 314839
+    checksum: sha256:af266aa0d7eec5a2c2f9408bd3bad043a1c3e88d6874cda223c660a877135bbb
+    name: libsemanage
+    evr: 3.11-1.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/l/libsepol-3.11-2.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 649524
+    checksum: sha256:3c66d498b67b0639085d2b56f24b2a2b10e2d4f4d3ea9a434fc8af08df089bfe
+    name: libsepol
+    evr: 3.11-2.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/l/libxcrypt-4.4.36-10.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 696641
+    checksum: sha256:3eb6dab92ac6918566b6499e71c46af6d70ebe6ca121fe0504aa08ff420c6484
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/m/mpdecimal-2.5.1-12.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 3348959
+    checksum: sha256:92ce1e7def3d278230b4ed1cdae436769c4a2bd2185e418f9ae77e42d849e419
+    name: mpdecimal
+    evr: 2.5.1-12.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/p/python-pip-23.3.2-11.el10_2.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 9453633
+    checksum: sha256:0c84b3fe9b9d3f9b51d4d6f1a0bcc8b717448620b44cbb9e1af361dda5740b86
+    name: python-pip
+    evr: 23.3.2-11.el10_2
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/p/python3.12-3.12.16-3.el10_3.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 20994383
+    checksum: sha256:74086760cdcce9e7f023ca23125f8fd79192636a9e3f63fdddad36171cf0704a
+    name: python3.12
+    evr: 3.12.16-3.el10_3
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/s/shadow-utils-4.15.0-13.el10.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 1930087
+    checksum: sha256:c38f2f54d05a47bb2c85ff0229ba8d9ed469b2096077b0d433dc48d4bd792bbd
+    name: shadow-utils
+    evr: 2:4.15.0-13.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/aarch64/baseos/source/SRPMS/Packages/t/tzdata-2026f-1.el10_3.src.rpm
+    repoid: ubi-10-for-aarch64-baseos-source-rpms
+    size: 944379
+    checksum: sha256:015f8f3a844b8bcb36a50413cf41861da073239a79df373344dd2a1166ef1cdf
+    name: tzdata
+    evr: 2026f-1.el10_3
   module_metadata: []
 - arch: ppc64le
   packages:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/l/libnsl2-2.0.0-1.el9.ppc64le.rpm
-    repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 34856
-    checksum: sha256:c2512678fbc0b12469c2a754895e75eceea5e13bc18efb09f619b8242d7e6f06
-    name: libnsl2
-    evr: 2.0.0-1.el9
-    sourcerpm: libnsl2-2.0.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/m/mpdecimal-2.5.1-3.el9.ppc64le.rpm
-    repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 106314
-    checksum: sha256:5689b49b6ebd204faaba278587ed7c6613af9ac48ca31c71d9d8ec343d7ddf07
-    name: mpdecimal
-    evr: 2.5.1-3.el9
-    sourcerpm: mpdecimal-2.5.1-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/p/python3.12-3.12.16-2.el9_9.ppc64le.rpm
-    repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 33154
-    checksum: sha256:266f64ec3c07476e9087f3df8cb77b5a051010a1064416dc08b01dff92aebd53
-    name: python3.12
-    evr: 3.12.16-2.el9_9
-    sourcerpm: python3.12-3.12.16-2.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/p/python3.12-libs-3.12.16-2.el9_9.ppc64le.rpm
-    repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 10106852
-    checksum: sha256:d57e7f2982f851d51d8fc9a1e9a835968e930c9732f3b16d0d9a468c1e53997e
-    name: python3.12-libs
-    evr: 3.12.16-2.el9_9
-    sourcerpm: python3.12-3.12.16-2.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/p/python3.12-pip-23.2.1-5.el9.noarch.rpm
-    repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 3370313
-    checksum: sha256:7abdc28c07f4286ef1da5a5033266f89b7aed4d61cb13b9fec3cfa7576ed6fde
-    name: python3.12-pip
-    evr: 23.2.1-5.el9
-    sourcerpm: python3.12-pip-23.2.1-5.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/p/python3.12-pip-wheel-23.2.1-5.el9.noarch.rpm
-    repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 1527128
-    checksum: sha256:b3271e01edab5152b4f62515faca4c171fb842b4e871f7d30651a076de621b0e
-    name: python3.12-pip-wheel
-    evr: 23.2.1-5.el9
-    sourcerpm: python3.12-pip-23.2.1-5.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/os/Packages/p/python3.12-setuptools-68.2.2-5.el9_6.noarch.rpm
-    repoid: ubi-9-for-ppc64le-appstream-rpms
-    size: 1654905
-    checksum: sha256:6a7ea24faa6a5f2686b5e5b103a09f63b929b9bef70f1392dfea4ec5ef57c819
-    name: python3.12-setuptools
-    evr: 68.2.2-5.el9_6
-    sourcerpm: python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/os/Packages/e/expat-2.5.0-9.el9_9.4.ppc64le.rpm
-    repoid: ubi-9-for-ppc64le-baseos-rpms
-    size: 133945
-    checksum: sha256:494d3f75e906f24f4161ce474230ee04a8421b1285ee9f968427dab8b9e1a594
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/p/python-unversioned-command-3.12.16-3.el10_3.noarch.rpm
+    repoid: ubi-10-for-ppc64le-appstream-rpms
+    size: 17464
+    checksum: sha256:6971746124cfa107a7e167fba0680020c805f4ba008e1ca791813f22d9eaa2d7
+    name: python-unversioned-command
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/appstream/os/Packages/p/python3-pip-23.3.2-11.el10_2.noarch.rpm
+    repoid: ubi-10-for-ppc64le-appstream-rpms
+    size: 3397397
+    checksum: sha256:9ec169d6dbee7913aed17a167c46d72106299b3311c21f4f6408cc8d3404b026
+    name: python3-pip
+    evr: 23.3.2-11.el10_2
+    sourcerpm: python-pip-23.3.2-11.el10_2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/e/expat-2.7.3-2.el10_3.8.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 141486
+    checksum: sha256:ca2869d3337d9790b3564507cb36c31c73af6148bd6151e21d7ab1b487f93a6c
     name: expat
-    evr: 2.5.0-9.el9_9.4
-    sourcerpm: expat-2.5.0-9.el9_9.4.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/os/Packages/l/libtirpc-1.3.3-9.el9.ppc64le.rpm
-    repoid: ubi-9-for-ppc64le-baseos-rpms
-    size: 112487
-    checksum: sha256:a2bfcdaf2d192dcae021e69c61a5783060ca3e247a0d4fd049336fa3bbd9033a
-    name: libtirpc
-    evr: 1.3.3-9.el9
-    sourcerpm: libtirpc-1.3.3-9.el9.src.rpm
+    evr: 2.7.3-2.el10_3.8
+    sourcerpm: expat-2.7.3-2.el10_3.8.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/g/gdbm-libs-1.23-12.el10_0.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 66610
+    checksum: sha256:910da23030b32ec558f1f687c6332ca31761ecc0b0c684b6ca306d1a7052297b
+    name: gdbm-libs
+    evr: 1:1.23-12.el10_0
+    sourcerpm: gdbm-1.23-12.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/l/libselinux-3.11-2.el10.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 119414
+    checksum: sha256:be29903177e848237cf9fb69ffe87777af7734d02aa962043a953a35d37faf94
+    name: libselinux
+    evr: 3.11-2.el10
+    sourcerpm: libselinux-3.11-2.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/l/libsemanage-3.11-1.el10.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 144016
+    checksum: sha256:fce97d8366f65bfb76c2b0d9563d6b44b80144b5ef5cf43ba4369fc92e47eb8d
+    name: libsemanage
+    evr: 3.11-1.el10
+    sourcerpm: libsemanage-3.11-1.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/l/libsepol-3.11-2.el10.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 392537
+    checksum: sha256:db5f7691596837af519b4053600456c577ebbe1b61637fd709e1a697c8c19669
+    name: libsepol
+    evr: 3.11-2.el10
+    sourcerpm: libsepol-3.11-2.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/l/libxcrypt-4.4.36-10.el10.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 138025
+    checksum: sha256:f41b21712c9bdd7e64b24d9806728ac0595bbd75015c99d91cbbdf3be1ae39e1
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+    sourcerpm: libxcrypt-4.4.36-10.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/m/mpdecimal-2.5.1-12.el10.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 108943
+    checksum: sha256:d586aaa66451ec41609dc69f0097d0addabe493f10e551e69466513123bbaf2e
+    name: mpdecimal
+    evr: 2.5.1-12.el10
+    sourcerpm: mpdecimal-2.5.1-12.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/p/python3-3.12.16-3.el10_3.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 35108
+    checksum: sha256:00578664eb25fc0adc9500750863e2315ce9b79f9d7bc0b60caecb258616f90b
+    name: python3
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/p/python3-libs-3.12.16-3.el10_3.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 9971234
+    checksum: sha256:b1b4aeb04b20e660a429102ec8db042266ca4b6d442267ca7fcad5c79daa8473
+    name: python3-libs
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/p/python3-pip-wheel-23.3.2-11.el10_2.noarch.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 1549827
+    checksum: sha256:7793efe2d3c655a180c730e388e1bbb714d653275c4d8f9791063321d1be72fe
+    name: python3-pip-wheel
+    evr: 23.3.2-11.el10_2
+    sourcerpm: python-pip-23.3.2-11.el10_2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10.ppc64le.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 1439041
+    checksum: sha256:a49c21ba89b915cf81083b7b4d181309a38c2005a09b3729039755c35ca93cda
+    name: shadow-utils
+    evr: 2:4.15.0-13.el10
+    sourcerpm: shadow-utils-4.15.0-13.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/os/Packages/t/tzdata-2026f-1.el10_3.noarch.rpm
+    repoid: ubi-10-for-ppc64le-baseos-rpms
+    size: 937316
+    checksum: sha256:c5af67d46426543b972c8c14e2272deedf8cfa859bb9f97497fce02d87268fd6
+    name: tzdata
+    evr: 2026f-1.el10_3
+    sourcerpm: tzdata-2026f-1.el10_3.src.rpm
   source:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/source/SRPMS/Packages/l/libnsl2-2.0.0-1.el9.src.rpm
-    repoid: ubi-9-for-ppc64le-appstream-source-rpms
-    size: 56885
-    checksum: sha256:28fda2510dfa3d80c6f227354c3e917a104374e97566419e71ef5e246887c4e2
-    name: libnsl2
-    evr: 2.0.0-1.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/source/SRPMS/Packages/m/mpdecimal-2.5.1-3.el9.src.rpm
-    repoid: ubi-9-for-ppc64le-appstream-source-rpms
-    size: 3334137
-    checksum: sha256:2f5ece89d6a8d892816f386462d8be291ad83f1500b4c4b3655dcc7ed5192c0d
-    name: mpdecimal
-    evr: 2.5.1-3.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/source/SRPMS/Packages/p/python3.12-3.12.16-2.el9_9.src.rpm
-    repoid: ubi-9-for-ppc64le-appstream-source-rpms
-    size: 20918744
-    checksum: sha256:52217cd83ae390b3ce182b3a2e4c5f0d1c24ebd0573337e0297d72c752df1796
-    name: python3.12
-    evr: 3.12.16-2.el9_9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/source/SRPMS/Packages/p/python3.12-pip-23.2.1-5.el9.src.rpm
-    repoid: ubi-9-for-ppc64le-appstream-source-rpms
-    size: 9384965
-    checksum: sha256:531550a86dfbc5454ec925dbb8417ac3269e1ed4083a5af2a58d7501d730e430
-    name: python3.12-pip
-    evr: 23.2.1-5.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/appstream/source/SRPMS/Packages/p/python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-    repoid: ubi-9-for-ppc64le-appstream-source-rpms
-    size: 2219637
-    checksum: sha256:8c42914fd3691cee14049a40d523a9ff1ebcd8fbf9e74b801b94f0f422ddb064
-    name: python3.12-setuptools
-    evr: 68.2.2-5.el9_6
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/source/SRPMS/Packages/e/expat-2.5.0-9.el9_9.4.src.rpm
-    repoid: ubi-9-for-ppc64le-baseos-source-rpms
-    size: 8414151
-    checksum: sha256:c461966c67935df3c01d4755d76b9b9ff8894936aaf99000716976ffad14acda
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/e/expat-2.7.3-2.el10_3.8.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 908065
+    checksum: sha256:a0549adbc7a67fb794b90da08ad568e9dd85c9f94ea0def17e8321662a8d267b
     name: expat
-    evr: 2.5.0-9.el9_9.4
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/source/SRPMS/Packages/l/libtirpc-1.3.3-9.el9.src.rpm
-    repoid: ubi-9-for-ppc64le-baseos-source-rpms
-    size: 589716
-    checksum: sha256:95d684042f4c5f63ac57923639fd1e7d6d278766b4ee99feb24baa5567fe4b7e
-    name: libtirpc
-    evr: 1.3.3-9.el9
+    evr: 2.7.3-2.el10_3.8
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/g/gdbm-1.23-12.el10_0.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 1155510
+    checksum: sha256:fbb507a42a8edb9d0d0cbc7ec394d1fe7bb7c2f0456b98ce4fb5fa20036b3cbc
+    name: gdbm
+    evr: 1:1.23-12.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/l/libselinux-3.11-2.el10.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 411772
+    checksum: sha256:623aeca2de002fe7b4442c0af5dbac863d714b90729f74b67685684601be89ee
+    name: libselinux
+    evr: 3.11-2.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/l/libsemanage-3.11-1.el10.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 314839
+    checksum: sha256:af266aa0d7eec5a2c2f9408bd3bad043a1c3e88d6874cda223c660a877135bbb
+    name: libsemanage
+    evr: 3.11-1.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/l/libsepol-3.11-2.el10.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 649524
+    checksum: sha256:3c66d498b67b0639085d2b56f24b2a2b10e2d4f4d3ea9a434fc8af08df089bfe
+    name: libsepol
+    evr: 3.11-2.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/l/libxcrypt-4.4.36-10.el10.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 696641
+    checksum: sha256:3eb6dab92ac6918566b6499e71c46af6d70ebe6ca121fe0504aa08ff420c6484
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/m/mpdecimal-2.5.1-12.el10.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 3348959
+    checksum: sha256:92ce1e7def3d278230b4ed1cdae436769c4a2bd2185e418f9ae77e42d849e419
+    name: mpdecimal
+    evr: 2.5.1-12.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/p/python-pip-23.3.2-11.el10_2.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 9453633
+    checksum: sha256:0c84b3fe9b9d3f9b51d4d6f1a0bcc8b717448620b44cbb9e1af361dda5740b86
+    name: python-pip
+    evr: 23.3.2-11.el10_2
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/p/python3.12-3.12.16-3.el10_3.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 20994383
+    checksum: sha256:74086760cdcce9e7f023ca23125f8fd79192636a9e3f63fdddad36171cf0704a
+    name: python3.12
+    evr: 3.12.16-3.el10_3
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/s/shadow-utils-4.15.0-13.el10.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 1930087
+    checksum: sha256:c38f2f54d05a47bb2c85ff0229ba8d9ed469b2096077b0d433dc48d4bd792bbd
+    name: shadow-utils
+    evr: 2:4.15.0-13.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/ppc64le/baseos/source/SRPMS/Packages/t/tzdata-2026f-1.el10_3.src.rpm
+    repoid: ubi-10-for-ppc64le-baseos-source-rpms
+    size: 944379
+    checksum: sha256:015f8f3a844b8bcb36a50413cf41861da073239a79df373344dd2a1166ef1cdf
+    name: tzdata
+    evr: 2026f-1.el10_3
   module_metadata: []
 - arch: s390x
   packages:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/l/libnsl2-2.0.0-1.el9.s390x.rpm
-    repoid: ubi-9-for-s390x-appstream-rpms
-    size: 32555
-    checksum: sha256:d53699f58ddc38f2a4b7538b7ec3bf7b44b426350fca5031410f016f6bfd18ee
-    name: libnsl2
-    evr: 2.0.0-1.el9
-    sourcerpm: libnsl2-2.0.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/m/mpdecimal-2.5.1-3.el9.s390x.rpm
-    repoid: ubi-9-for-s390x-appstream-rpms
-    size: 94813
-    checksum: sha256:b293069c431822060b400b3e9c05d93cd622b073578a69daeba394a7c148d933
-    name: mpdecimal
-    evr: 2.5.1-3.el9
-    sourcerpm: mpdecimal-2.5.1-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/p/python3.12-3.12.16-2.el9_9.s390x.rpm
-    repoid: ubi-9-for-s390x-appstream-rpms
-    size: 32957
-    checksum: sha256:3694c49068be4135b0c7cb9c80f72596bd8159732ac8f9b1d5cf3e724caefea6
-    name: python3.12
-    evr: 3.12.16-2.el9_9
-    sourcerpm: python3.12-3.12.16-2.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/p/python3.12-libs-3.12.16-2.el9_9.s390x.rpm
-    repoid: ubi-9-for-s390x-appstream-rpms
-    size: 9988713
-    checksum: sha256:1223fe9aff46a52a5e4b73f73afc8210983fc7ac06167711e4d65324f1fa7365
-    name: python3.12-libs
-    evr: 3.12.16-2.el9_9
-    sourcerpm: python3.12-3.12.16-2.el9_9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/p/python3.12-pip-23.2.1-5.el9.noarch.rpm
-    repoid: ubi-9-for-s390x-appstream-rpms
-    size: 3370313
-    checksum: sha256:7abdc28c07f4286ef1da5a5033266f89b7aed4d61cb13b9fec3cfa7576ed6fde
-    name: python3.12-pip
-    evr: 23.2.1-5.el9
-    sourcerpm: python3.12-pip-23.2.1-5.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/p/python3.12-pip-wheel-23.2.1-5.el9.noarch.rpm
-    repoid: ubi-9-for-s390x-appstream-rpms
-    size: 1527128
-    checksum: sha256:b3271e01edab5152b4f62515faca4c171fb842b4e871f7d30651a076de621b0e
-    name: python3.12-pip-wheel
-    evr: 23.2.1-5.el9
-    sourcerpm: python3.12-pip-23.2.1-5.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/os/Packages/p/python3.12-setuptools-68.2.2-5.el9_6.noarch.rpm
-    repoid: ubi-9-for-s390x-appstream-rpms
-    size: 1654905
-    checksum: sha256:6a7ea24faa6a5f2686b5e5b103a09f63b929b9bef70f1392dfea4ec5ef57c819
-    name: python3.12-setuptools
-    evr: 68.2.2-5.el9_6
-    sourcerpm: python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/os/Packages/e/expat-2.5.0-9.el9_9.4.s390x.rpm
-    repoid: ubi-9-for-s390x-baseos-rpms
-    size: 125235
-    checksum: sha256:905c0cc4f85571df533a582fd689cdef3049a769dc8ca3030f5f701b1de4083c
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/p/python-unversioned-command-3.12.16-3.el10_3.noarch.rpm
+    repoid: ubi-10-for-s390x-appstream-rpms
+    size: 17464
+    checksum: sha256:6971746124cfa107a7e167fba0680020c805f4ba008e1ca791813f22d9eaa2d7
+    name: python-unversioned-command
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/appstream/os/Packages/p/python3-pip-23.3.2-11.el10_2.noarch.rpm
+    repoid: ubi-10-for-s390x-appstream-rpms
+    size: 3397397
+    checksum: sha256:9ec169d6dbee7913aed17a167c46d72106299b3311c21f4f6408cc8d3404b026
+    name: python3-pip
+    evr: 23.3.2-11.el10_2
+    sourcerpm: python-pip-23.3.2-11.el10_2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/e/expat-2.7.3-2.el10_3.8.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 140073
+    checksum: sha256:094bddeea922ef3d8e4cee8d8965944e81845639425cc78171f68a483e2dcd22
     name: expat
-    evr: 2.5.0-9.el9_9.4
-    sourcerpm: expat-2.5.0-9.el9_9.4.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/os/Packages/l/libtirpc-1.3.3-9.el9.s390x.rpm
-    repoid: ubi-9-for-s390x-baseos-rpms
-    size: 96807
-    checksum: sha256:15e22f029018e50dbd098b5c7fcfbd004aa19abe4952b092ee2858b9d33534e3
-    name: libtirpc
-    evr: 1.3.3-9.el9
-    sourcerpm: libtirpc-1.3.3-9.el9.src.rpm
+    evr: 2.7.3-2.el10_3.8
+    sourcerpm: expat-2.7.3-2.el10_3.8.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/g/gdbm-libs-1.23-12.el10_0.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 62973
+    checksum: sha256:4af24e2bec7188590db4b2033aeedd6fc2ac198df8f673219dd2f9dc0b6800e2
+    name: gdbm-libs
+    evr: 1:1.23-12.el10_0
+    sourcerpm: gdbm-1.23-12.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/l/libselinux-3.11-2.el10.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 112374
+    checksum: sha256:fb6d94670534ba0ad6c009b72e309ee4456045b541d6c837a5d9d8ab53bba216
+    name: libselinux
+    evr: 3.11-2.el10
+    sourcerpm: libselinux-3.11-2.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/l/libsemanage-3.11-1.el10.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 133648
+    checksum: sha256:b50a538060e69bdd112c9294223327c147e55f6cf656afa018a3fd063558a2d6
+    name: libsemanage
+    evr: 3.11-1.el10
+    sourcerpm: libsemanage-3.11-1.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/l/libsepol-3.11-2.el10.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 370495
+    checksum: sha256:d3e31983a6f06642d0f3f07f753131515d01dd8de99b9422b3be4180c16032a6
+    name: libsepol
+    evr: 3.11-2.el10
+    sourcerpm: libsepol-3.11-2.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/l/libxcrypt-4.4.36-10.el10.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 132147
+    checksum: sha256:ad3c8dd53f9e752795e21c00b3469dcb72a848c8e16ca25fb61bcd71a840c44d
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+    sourcerpm: libxcrypt-4.4.36-10.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/m/mpdecimal-2.5.1-12.el10.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 104841
+    checksum: sha256:924dd0840a99f5f2cca44f95880586acc9451dafa5ec448e0f8bfa9479150c57
+    name: mpdecimal
+    evr: 2.5.1-12.el10
+    sourcerpm: mpdecimal-2.5.1-12.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/p/python3-3.12.16-3.el10_3.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 34834
+    checksum: sha256:2dc7c95227c88721460260384018bcbd5403ca5aa7386189de35a620b18d00b2
+    name: python3
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/p/python3-libs-3.12.16-3.el10_3.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 9986967
+    checksum: sha256:d2ffe74d332634fce0a8f1a8639f70e7bd51b7b12fcd23d1d2fbe26a1cfc6c3b
+    name: python3-libs
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/p/python3-pip-wheel-23.3.2-11.el10_2.noarch.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 1549827
+    checksum: sha256:7793efe2d3c655a180c730e388e1bbb714d653275c4d8f9791063321d1be72fe
+    name: python3-pip-wheel
+    evr: 23.3.2-11.el10_2
+    sourcerpm: python-pip-23.3.2-11.el10_2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10.s390x.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 1427859
+    checksum: sha256:78686025081aec8aa5233af3808e72de819c0942d2817f6ea046e8f2b2151b74
+    name: shadow-utils
+    evr: 2:4.15.0-13.el10
+    sourcerpm: shadow-utils-4.15.0-13.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/os/Packages/t/tzdata-2026f-1.el10_3.noarch.rpm
+    repoid: ubi-10-for-s390x-baseos-rpms
+    size: 937316
+    checksum: sha256:c5af67d46426543b972c8c14e2272deedf8cfa859bb9f97497fce02d87268fd6
+    name: tzdata
+    evr: 2026f-1.el10_3
+    sourcerpm: tzdata-2026f-1.el10_3.src.rpm
   source:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/source/SRPMS/Packages/l/libnsl2-2.0.0-1.el9.src.rpm
-    repoid: ubi-9-for-s390x-appstream-source-rpms
-    size: 56885
-    checksum: sha256:28fda2510dfa3d80c6f227354c3e917a104374e97566419e71ef5e246887c4e2
-    name: libnsl2
-    evr: 2.0.0-1.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/source/SRPMS/Packages/m/mpdecimal-2.5.1-3.el9.src.rpm
-    repoid: ubi-9-for-s390x-appstream-source-rpms
-    size: 3334137
-    checksum: sha256:2f5ece89d6a8d892816f386462d8be291ad83f1500b4c4b3655dcc7ed5192c0d
-    name: mpdecimal
-    evr: 2.5.1-3.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/source/SRPMS/Packages/p/python3.12-3.12.16-2.el9_9.src.rpm
-    repoid: ubi-9-for-s390x-appstream-source-rpms
-    size: 20918744
-    checksum: sha256:52217cd83ae390b3ce182b3a2e4c5f0d1c24ebd0573337e0297d72c752df1796
-    name: python3.12
-    evr: 3.12.16-2.el9_9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/source/SRPMS/Packages/p/python3.12-pip-23.2.1-5.el9.src.rpm
-    repoid: ubi-9-for-s390x-appstream-source-rpms
-    size: 9384965
-    checksum: sha256:531550a86dfbc5454ec925dbb8417ac3269e1ed4083a5af2a58d7501d730e430
-    name: python3.12-pip
-    evr: 23.2.1-5.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/appstream/source/SRPMS/Packages/p/python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-    repoid: ubi-9-for-s390x-appstream-source-rpms
-    size: 2219637
-    checksum: sha256:8c42914fd3691cee14049a40d523a9ff1ebcd8fbf9e74b801b94f0f422ddb064
-    name: python3.12-setuptools
-    evr: 68.2.2-5.el9_6
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/source/SRPMS/Packages/e/expat-2.5.0-9.el9_9.4.src.rpm
-    repoid: ubi-9-for-s390x-baseos-source-rpms
-    size: 8414151
-    checksum: sha256:c461966c67935df3c01d4755d76b9b9ff8894936aaf99000716976ffad14acda
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/e/expat-2.7.3-2.el10_3.8.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 908065
+    checksum: sha256:a0549adbc7a67fb794b90da08ad568e9dd85c9f94ea0def17e8321662a8d267b
     name: expat
-    evr: 2.5.0-9.el9_9.4
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/source/SRPMS/Packages/l/libtirpc-1.3.3-9.el9.src.rpm
-    repoid: ubi-9-for-s390x-baseos-source-rpms
-    size: 589716
-    checksum: sha256:95d684042f4c5f63ac57923639fd1e7d6d278766b4ee99feb24baa5567fe4b7e
-    name: libtirpc
-    evr: 1.3.3-9.el9
+    evr: 2.7.3-2.el10_3.8
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/g/gdbm-1.23-12.el10_0.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 1155510
+    checksum: sha256:fbb507a42a8edb9d0d0cbc7ec394d1fe7bb7c2f0456b98ce4fb5fa20036b3cbc
+    name: gdbm
+    evr: 1:1.23-12.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/l/libselinux-3.11-2.el10.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 411772
+    checksum: sha256:623aeca2de002fe7b4442c0af5dbac863d714b90729f74b67685684601be89ee
+    name: libselinux
+    evr: 3.11-2.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/l/libsemanage-3.11-1.el10.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 314839
+    checksum: sha256:af266aa0d7eec5a2c2f9408bd3bad043a1c3e88d6874cda223c660a877135bbb
+    name: libsemanage
+    evr: 3.11-1.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/l/libsepol-3.11-2.el10.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 649524
+    checksum: sha256:3c66d498b67b0639085d2b56f24b2a2b10e2d4f4d3ea9a434fc8af08df089bfe
+    name: libsepol
+    evr: 3.11-2.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/l/libxcrypt-4.4.36-10.el10.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 696641
+    checksum: sha256:3eb6dab92ac6918566b6499e71c46af6d70ebe6ca121fe0504aa08ff420c6484
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/m/mpdecimal-2.5.1-12.el10.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 3348959
+    checksum: sha256:92ce1e7def3d278230b4ed1cdae436769c4a2bd2185e418f9ae77e42d849e419
+    name: mpdecimal
+    evr: 2.5.1-12.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/p/python-pip-23.3.2-11.el10_2.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 9453633
+    checksum: sha256:0c84b3fe9b9d3f9b51d4d6f1a0bcc8b717448620b44cbb9e1af361dda5740b86
+    name: python-pip
+    evr: 23.3.2-11.el10_2
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/p/python3.12-3.12.16-3.el10_3.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 20994383
+    checksum: sha256:74086760cdcce9e7f023ca23125f8fd79192636a9e3f63fdddad36171cf0704a
+    name: python3.12
+    evr: 3.12.16-3.el10_3
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/s/shadow-utils-4.15.0-13.el10.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 1930087
+    checksum: sha256:c38f2f54d05a47bb2c85ff0229ba8d9ed469b2096077b0d433dc48d4bd792bbd
+    name: shadow-utils
+    evr: 2:4.15.0-13.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/s390x/baseos/source/SRPMS/Packages/t/tzdata-2026f-1.el10_3.src.rpm
+    repoid: ubi-10-for-s390x-baseos-source-rpms
+    size: 944379
+    checksum: sha256:015f8f3a844b8bcb36a50413cf41861da073239a79df373344dd2a1166ef1cdf
+    name: tzdata
+    evr: 2026f-1.el10_3
   module_metadata: []
 - arch: x86_64
   packages:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/l/libnsl2-2.0.0-1.el9.x86_64.rpm
-    repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 33287
-    checksum: sha256:052f7a182180528ba6e3c4378e5dcfb84640594a3e2e7bbe4f0167381e824ce0
-    name: libnsl2
-    evr: 2.0.0-1.el9
-    sourcerpm: libnsl2-2.0.0-1.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/m/mpdecimal-2.5.1-3.el9.x86_64.rpm
-    repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 89670
-    checksum: sha256:89a8c9951ac56bed2caa1adbcba349c021af1134b6e2df3fc0a8a60577a4f54d
-    name: mpdecimal
-    evr: 2.5.1-3.el9
-    sourcerpm: mpdecimal-2.5.1-3.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/python3.12-3.12.15-1.el9_8.x86_64.rpm
-    repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 32669
-    checksum: sha256:819f912b87f620c462ab6500eea6ac8acf1c41c395af39746c30db2ab84e5629
-    name: python3.12
-    evr: 3.12.15-1.el9_8
-    sourcerpm: python3.12-3.12.15-1.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/python3.12-libs-3.12.15-1.el9_8.x86_64.rpm
-    repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 10213038
-    checksum: sha256:d2791de143c4172a6a2c272521071f580a78d3527781e074d8d2405de66fda2c
-    name: python3.12-libs
-    evr: 3.12.15-1.el9_8
-    sourcerpm: python3.12-3.12.15-1.el9_8.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/python3.12-pip-23.2.1-5.el9.noarch.rpm
-    repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 3370313
-    checksum: sha256:7abdc28c07f4286ef1da5a5033266f89b7aed4d61cb13b9fec3cfa7576ed6fde
-    name: python3.12-pip
-    evr: 23.2.1-5.el9
-    sourcerpm: python3.12-pip-23.2.1-5.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/python3.12-pip-wheel-23.2.1-5.el9.noarch.rpm
-    repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 1527128
-    checksum: sha256:b3271e01edab5152b4f62515faca4c171fb842b4e871f7d30651a076de621b0e
-    name: python3.12-pip-wheel
-    evr: 23.2.1-5.el9
-    sourcerpm: python3.12-pip-23.2.1-5.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/p/python3.12-setuptools-68.2.2-5.el9_6.noarch.rpm
-    repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 1654905
-    checksum: sha256:6a7ea24faa6a5f2686b5e5b103a09f63b929b9bef70f1392dfea4ec5ef57c819
-    name: python3.12-setuptools
-    evr: 68.2.2-5.el9_6
-    sourcerpm: python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/e/expat-2.5.0-9.el9_9.4.x86_64.rpm
-    repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 129305
-    checksum: sha256:9e8c9375b2d88064de2dbaff424a72a913bb0c2809c6cddb48d00cd2176e61ee
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/python-unversioned-command-3.12.16-3.el10_3.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 17464
+    checksum: sha256:6971746124cfa107a7e167fba0680020c805f4ba008e1ca791813f22d9eaa2d7
+    name: python-unversioned-command
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/appstream/os/Packages/p/python3-pip-23.3.2-11.el10_2.noarch.rpm
+    repoid: ubi-10-for-x86_64-appstream-rpms
+    size: 3397397
+    checksum: sha256:9ec169d6dbee7913aed17a167c46d72106299b3311c21f4f6408cc8d3404b026
+    name: python3-pip
+    evr: 23.3.2-11.el10_2
+    sourcerpm: python-pip-23.3.2-11.el10_2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/e/expat-2.7.3-2.el10_3.8.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 134235
+    checksum: sha256:6986a1d442981bb2ab7c17478dc5ecfba71ec3f484799e7e27f316c07a03b1ec
     name: expat
-    evr: 2.5.0-9.el9_9.4
-    sourcerpm: expat-2.5.0-9.el9_9.4.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/l/libtirpc-1.3.3-9.el9.x86_64.rpm
-    repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 98934
-    checksum: sha256:f82cd69dc3aac881d5b574930c7d274687054cb5b03d3a8e3affa7bbcd5950b1
-    name: libtirpc
-    evr: 1.3.3-9.el9
-    sourcerpm: libtirpc-1.3.3-9.el9.src.rpm
+    evr: 2.7.3-2.el10_3.8
+    sourcerpm: expat-2.7.3-2.el10_3.8.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/g/gdbm-libs-1.23-12.el10_0.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 61329
+    checksum: sha256:9b3a0e96223cf82a4e1b30582738aef95b9866e7eeb71d3e6c8055c11700286b
+    name: gdbm-libs
+    evr: 1:1.23-12.el10_0
+    sourcerpm: gdbm-1.23-12.el10_0.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/l/libselinux-3.11-2.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 108045
+    checksum: sha256:8ef4008334468fa9eda143afa556de20b900cc66df6385ca3fe25b2d6911883c
+    name: libselinux
+    evr: 3.11-2.el10
+    sourcerpm: libselinux-3.11-2.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/l/libsemanage-3.11-1.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 131430
+    checksum: sha256:915ce0047ef89e5e6b3f8869b840cd85243e5347260c57b2f0502ff88847559d
+    name: libsemanage
+    evr: 3.11-1.el10
+    sourcerpm: libsemanage-3.11-1.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/l/libsepol-3.11-2.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 363667
+    checksum: sha256:dfe7523ec887842b15b18f2c1b89182a802c45a06cb781c062e819378380f6ce
+    name: libsepol
+    evr: 3.11-2.el10
+    sourcerpm: libsepol-3.11-2.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/l/libxcrypt-4.4.36-10.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 127002
+    checksum: sha256:aaf3d1f7a232c9e583d6c52904c9b640e0dd3de4be80219eab0de3d66601dac4
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+    sourcerpm: libxcrypt-4.4.36-10.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/m/mpdecimal-2.5.1-12.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 93985
+    checksum: sha256:9dcf5d5b162c4642c48c66ad371f89b1bca8d3b4921ef0fa947c5bce9afab8b8
+    name: mpdecimal
+    evr: 2.5.1-12.el10
+    sourcerpm: mpdecimal-2.5.1-12.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/p/python3-3.12.16-3.el10_3.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 35039
+    checksum: sha256:64579fc078aecc74af4da15029e3cbb32e35b64ba9c103e52504cbde6849372a
+    name: python3
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/p/python3-libs-3.12.16-3.el10_3.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 9933700
+    checksum: sha256:f3c2e7d374e628f1f9dafd328c6e8eaba99d82b040cc6e6b48e2266e884b9d43
+    name: python3-libs
+    evr: 3.12.16-3.el10_3
+    sourcerpm: python3.12-3.12.16-3.el10_3.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/p/python3-pip-wheel-23.3.2-11.el10_2.noarch.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 1549827
+    checksum: sha256:7793efe2d3c655a180c730e388e1bbb714d653275c4d8f9791063321d1be72fe
+    name: python3-pip-wheel
+    evr: 23.3.2-11.el10_2
+    sourcerpm: python-pip-23.3.2-11.el10_2.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/s/shadow-utils-4.15.0-13.el10.x86_64.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 1413886
+    checksum: sha256:a3e7f56647fae40a6a5030d6a368148906ed60511754dbebe9427c4bb4f587ee
+    name: shadow-utils
+    evr: 2:4.15.0-13.el10
+    sourcerpm: shadow-utils-4.15.0-13.el10.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/os/Packages/t/tzdata-2026f-1.el10_3.noarch.rpm
+    repoid: ubi-10-for-x86_64-baseos-rpms
+    size: 937316
+    checksum: sha256:c5af67d46426543b972c8c14e2272deedf8cfa859bb9f97497fce02d87268fd6
+    name: tzdata
+    evr: 2026f-1.el10_3
+    sourcerpm: tzdata-2026f-1.el10_3.src.rpm
   source:
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/source/SRPMS/Packages/l/libnsl2-2.0.0-1.el9.src.rpm
-    repoid: ubi-9-for-x86_64-appstream-source-rpms
-    size: 56885
-    checksum: sha256:28fda2510dfa3d80c6f227354c3e917a104374e97566419e71ef5e246887c4e2
-    name: libnsl2
-    evr: 2.0.0-1.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/source/SRPMS/Packages/m/mpdecimal-2.5.1-3.el9.src.rpm
-    repoid: ubi-9-for-x86_64-appstream-source-rpms
-    size: 3334137
-    checksum: sha256:2f5ece89d6a8d892816f386462d8be291ad83f1500b4c4b3655dcc7ed5192c0d
-    name: mpdecimal
-    evr: 2.5.1-3.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/source/SRPMS/Packages/p/python3.12-3.12.15-1.el9_8.src.rpm
-    repoid: ubi-9-for-x86_64-appstream-source-rpms
-    size: 20904561
-    checksum: sha256:8a3db1154cbfe206ac68b31268348da6039522d09be22520dd94207417146ebd
-    name: python3.12
-    evr: 3.12.15-1.el9_8
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/source/SRPMS/Packages/p/python3.12-pip-23.2.1-5.el9.src.rpm
-    repoid: ubi-9-for-x86_64-appstream-source-rpms
-    size: 9384965
-    checksum: sha256:531550a86dfbc5454ec925dbb8417ac3269e1ed4083a5af2a58d7501d730e430
-    name: python3.12-pip
-    evr: 23.2.1-5.el9
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/source/SRPMS/Packages/p/python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-    repoid: ubi-9-for-x86_64-appstream-source-rpms
-    size: 2219637
-    checksum: sha256:8c42914fd3691cee14049a40d523a9ff1ebcd8fbf9e74b801b94f0f422ddb064
-    name: python3.12-setuptools
-    evr: 68.2.2-5.el9_6
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/e/expat-2.5.0-9.el9_9.4.src.rpm
-    repoid: ubi-9-for-x86_64-baseos-source-rpms
-    size: 8414151
-    checksum: sha256:c461966c67935df3c01d4755d76b9b9ff8894936aaf99000716976ffad14acda
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/e/expat-2.7.3-2.el10_3.8.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 908065
+    checksum: sha256:a0549adbc7a67fb794b90da08ad568e9dd85c9f94ea0def17e8321662a8d267b
     name: expat
-    evr: 2.5.0-9.el9_9.4
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/l/libtirpc-1.3.3-9.el9.src.rpm
-    repoid: ubi-9-for-x86_64-baseos-source-rpms
-    size: 589716
-    checksum: sha256:95d684042f4c5f63ac57923639fd1e7d6d278766b4ee99feb24baa5567fe4b7e
-    name: libtirpc
-    evr: 1.3.3-9.el9
+    evr: 2.7.3-2.el10_3.8
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/g/gdbm-1.23-12.el10_0.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 1155510
+    checksum: sha256:fbb507a42a8edb9d0d0cbc7ec394d1fe7bb7c2f0456b98ce4fb5fa20036b3cbc
+    name: gdbm
+    evr: 1:1.23-12.el10_0
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/l/libselinux-3.11-2.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 411772
+    checksum: sha256:623aeca2de002fe7b4442c0af5dbac863d714b90729f74b67685684601be89ee
+    name: libselinux
+    evr: 3.11-2.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/l/libsemanage-3.11-1.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 314839
+    checksum: sha256:af266aa0d7eec5a2c2f9408bd3bad043a1c3e88d6874cda223c660a877135bbb
+    name: libsemanage
+    evr: 3.11-1.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/l/libsepol-3.11-2.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 649524
+    checksum: sha256:3c66d498b67b0639085d2b56f24b2a2b10e2d4f4d3ea9a434fc8af08df089bfe
+    name: libsepol
+    evr: 3.11-2.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/l/libxcrypt-4.4.36-10.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 696641
+    checksum: sha256:3eb6dab92ac6918566b6499e71c46af6d70ebe6ca121fe0504aa08ff420c6484
+    name: libxcrypt
+    evr: 4.4.36-10.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/m/mpdecimal-2.5.1-12.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 3348959
+    checksum: sha256:92ce1e7def3d278230b4ed1cdae436769c4a2bd2185e418f9ae77e42d849e419
+    name: mpdecimal
+    evr: 2.5.1-12.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/p/python-pip-23.3.2-11.el10_2.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 9453633
+    checksum: sha256:0c84b3fe9b9d3f9b51d4d6f1a0bcc8b717448620b44cbb9e1af361dda5740b86
+    name: python-pip
+    evr: 23.3.2-11.el10_2
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/p/python3.12-3.12.16-3.el10_3.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 20994383
+    checksum: sha256:74086760cdcce9e7f023ca23125f8fd79192636a9e3f63fdddad36171cf0704a
+    name: python3.12
+    evr: 3.12.16-3.el10_3
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/s/shadow-utils-4.15.0-13.el10.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 1930087
+    checksum: sha256:c38f2f54d05a47bb2c85ff0229ba8d9ed469b2096077b0d433dc48d4bd792bbd
+    name: shadow-utils
+    evr: 2:4.15.0-13.el10
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi10/10/x86_64/baseos/source/SRPMS/Packages/t/tzdata-2026f-1.el10_3.src.rpm
+    repoid: ubi-10-for-x86_64-baseos-source-rpms
+    size: 944379
+    checksum: sha256:015f8f3a844b8bcb36a50413cf41861da073239a79df373344dd2a1166ef1cdf
+    name: tzdata
+    evr: 2026f-1.el10_3
   module_metadata: []

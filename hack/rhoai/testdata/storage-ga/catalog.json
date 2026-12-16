@@ -1,0 +1,3281 @@
+{
+  "metadata": {
+    "01cb95e51c71957cc17c2b71a6bea76a8a9fd5c4e444e6f69e69aacd100910f6": {
+      "dependencies": [
+        "pycparser; implementation_name != \"PyPy\""
+      ],
+      "extras": [],
+      "name": "cffi",
+      "python": ">=3.10",
+      "version": "2.1.1"
+    },
+    "0200d67a3be734d2f7042096d116f6226f36845cb25658a7c1f431c7cc777f4e": {
+      "dependencies": [],
+      "extras": [],
+      "name": "krb5",
+      "python": ">=3.9",
+      "version": "0.10.0"
+    },
+    "02a9000ed8edba4986c4925239c1e36495c0615083c10cdf0edae331904714a8": {
+      "dependencies": [
+        "urllib3>=2.2.2",
+        "typing_extensions>=4.6.0; python_version < \"3.12\"",
+        "fastimport; extra == \"fastimport\"",
+        "urllib3>=2.2.2; extra == \"https\"",
+        "gpg; extra == \"pgp\"",
+        "pysequoia>=0.1.35; extra == \"sequoia\"",
+        "paramiko; extra == \"paramiko\"",
+        "rich; extra == \"colordiff\"",
+        "ruff==0.17.3; extra == \"dev\"",
+        "mypy==2.4.1; extra == \"dev\"",
+        "dissolve>=0.1.1; extra == \"dev\"",
+        "codespell==2.4.3; extra == \"dev\"",
+        "hypothesis>=6; extra == \"hypothesis\"",
+        "merge3; extra == \"merge\"",
+        "atheris; extra == \"fuzzing\"",
+        "patiencediff; extra == \"patiencediff\"",
+        "munkres; extra == \"range-diff\"",
+        "aiohttp; extra == \"aiohttp\"",
+        "sha1dc; extra == \"sha1dc\""
+      ],
+      "extras": [
+        "fastimport",
+        "https",
+        "pgp",
+        "sequoia",
+        "paramiko",
+        "colordiff",
+        "dev",
+        "hypothesis",
+        "merge",
+        "fuzzing",
+        "patiencediff",
+        "range-diff",
+        "aiohttp",
+        "sha1dc"
+      ],
+      "name": "dulwich",
+      "python": ">=3.10",
+      "version": "1.2.22"
+    },
+    "0587167d1466b423985fa29ab853c521248684cb316bf7f95ea4a30d541638aa": {
+      "dependencies": [],
+      "extras": [],
+      "name": "frozenlist",
+      "python": ">=3.9",
+      "version": "1.8.0"
+    },
+    "069576fa26443978d5d7744f48a5ae0a192945f00f75cc8941a631d98f7de0c3": {
+      "dependencies": [
+        "idna>=2.0",
+        "multidict>=4.0",
+        "propcache>=0.2.1"
+      ],
+      "extras": [],
+      "name": "yarl",
+      "python": ">=3.10",
+      "version": "1.25.1"
+    },
+    "07082dfdd61cb1b39d87286a3e0c0ededed514e9e0fcdcf8fd5a8dd54fed3837": {
+      "dependencies": [
+        "requests>=1.1.0",
+        "cryptography>=1.3",
+        "pyspnego[kerberos]"
+      ],
+      "extras": [],
+      "name": "requests-kerberos",
+      "python": ">=3.6",
+      "version": "0.15.0"
+    },
+    "0d6353f9b2a4718995fc9252e2d73327bbad037998a643f7c9aac4c8ee19c7d7": {
+      "dependencies": [
+        "cryptography",
+        "sspilib>=0.5.0; sys_platform == \"win32\"",
+        "gssapi>=1.6.0; sys_platform != \"win32\" and extra == \"kerberos\"",
+        "krb5>=0.3.0; sys_platform != \"win32\" and extra == \"kerberos\"",
+        "ruamel.yaml; extra == \"yaml\""
+      ],
+      "extras": [
+        "kerberos",
+        "yaml"
+      ],
+      "name": "pyspnego",
+      "python": ">=3.9",
+      "version": "0.12.4"
+    },
+    "15a759e31ea4852e16a8f7e6ad9fa4fe27113827af91a1ef11bfffadc571a6ef": {
+      "dependencies": [
+        "isodate>=0.6.1",
+        "azure-core>=1.38.3",
+        "typing-extensions>=4.6.0",
+        "cryptography>=2.1.4",
+        "azure-core[aio]>=1.38.3; extra == \"aio\"",
+        "azure-storage-extensions<1.0.0,>=0.1.0; extra == \"ext-checksums\""
+      ],
+      "extras": [
+        "aio",
+        "ext-checksums"
+      ],
+      "name": "azure-storage-file-share",
+      "python": ">=3.10",
+      "version": "12.27.1"
+    },
+    "1800e80a3b8701f07ff38a727c45877686d32e580c5c7ca153ceef1df1a60236": {
+      "dependencies": [
+        "protobuf<8.0.0,>=6.33.5",
+        "google-api-core>=2.25.0; extra == \"testing\""
+      ],
+      "extras": [
+        "testing"
+      ],
+      "name": "proto-plus",
+      "python": ">=3.10",
+      "version": "1.29.0"
+    },
+    "1c2c5b7c518aa7582459a623dfe4523b66a05add1fdef2f18fb8cc6fd3026766": {
+      "dependencies": [
+        "typing-extensions>=4.5.0"
+      ],
+      "extras": [],
+      "name": "opentelemetry-api",
+      "python": ">=3.10",
+      "version": "1.45.2"
+    },
+    "1d7ac7d8ebbff2ca406c6089e1f0d62933ed0ac283c05bc4a86b75a90356489a": {
+      "dependencies": [
+        "cffi>=2.0.0 ; platform_python_implementation != 'PyPy'",
+        "typing-extensions>=4.13.2 ; python_full_version < '3.11'",
+        "bcrypt>=3.1.5 ; extra == 'ssh'"
+      ],
+      "extras": [
+        "ssh"
+      ],
+      "name": "cryptography",
+      "python": ">=3.9, !=3.9.0, !=3.9.1",
+      "version": "50.0.2"
+    },
+    "1f43160f950096ddbf797545277a57c89a3ed4e69912cc7a80763077a20e6b84": {
+      "dependencies": [],
+      "extras": [],
+      "name": "PyYAML",
+      "python": ">=3.10",
+      "version": "6.0.4"
+    },
+    "2191046d7d724928b955025244fa7e93a7e15738920614bf0da38823d145ee21": {
+      "dependencies": [
+        "msal<2,>=1.29",
+        "portalocker<4,>=1.4; extra == \"portalocker\""
+      ],
+      "extras": [
+        "portalocker"
+      ],
+      "name": "msal-extensions",
+      "python": ">=3.9",
+      "version": "1.3.1"
+    },
+    "21ac874bb106a90ff80ef341dd135141d989618b441d0e51a82f32fb075b6b4c": {
+      "dependencies": [
+        "six>=1.5"
+      ],
+      "extras": [],
+      "name": "python-dateutil",
+      "python": "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+      "version": "2.9.0.post0"
+    },
+    "21b8b5af63bb30900eb537d3f8503feb761bbb8216af40e4bd377e949b185b7c": {
+      "dependencies": [
+        "idna>=2.0",
+        "multidict>=4.0",
+        "propcache>=0.2.1"
+      ],
+      "extras": [],
+      "name": "yarl",
+      "python": ">=3.10",
+      "version": "1.25.1"
+    },
+    "223ae6b7c3768b4ad5693de2918cca9371c6bea32ded0a780204210d8c316ed4": {
+      "dependencies": [],
+      "extras": [],
+      "name": "docopt",
+      "python": "",
+      "version": "0.6.2"
+    },
+    "263d32c501e7a52d2dc62b50412f5927df91ea98603823f432fc291ac41b47cc": {
+      "dependencies": [
+        "urllib3>=2.2.2",
+        "typing_extensions>=4.6.0; python_version < \"3.12\"",
+        "fastimport; extra == \"fastimport\"",
+        "urllib3>=2.2.2; extra == \"https\"",
+        "gpg; extra == \"pgp\"",
+        "pysequoia>=0.1.35; extra == \"sequoia\"",
+        "paramiko; extra == \"paramiko\"",
+        "rich; extra == \"colordiff\"",
+        "ruff==0.17.3; extra == \"dev\"",
+        "mypy==2.4.1; extra == \"dev\"",
+        "dissolve>=0.1.1; extra == \"dev\"",
+        "codespell==2.4.3; extra == \"dev\"",
+        "hypothesis>=6; extra == \"hypothesis\"",
+        "merge3; extra == \"merge\"",
+        "atheris; extra == \"fuzzing\"",
+        "patiencediff; extra == \"patiencediff\"",
+        "munkres; extra == \"range-diff\"",
+        "aiohttp; extra == \"aiohttp\"",
+        "sha1dc; extra == \"sha1dc\""
+      ],
+      "extras": [
+        "fastimport",
+        "https",
+        "pgp",
+        "sequoia",
+        "paramiko",
+        "colordiff",
+        "dev",
+        "hypothesis",
+        "merge",
+        "fuzzing",
+        "patiencediff",
+        "range-diff",
+        "aiohttp",
+        "sha1dc"
+      ],
+      "name": "dulwich",
+      "python": ">=3.10",
+      "version": "1.2.22"
+    },
+    "2797cbeecc67dcad8618013f9685a8705c863cddc553c3271703bcef736eb67f": {
+      "dependencies": [
+        "pyasn1<0.7.0,>=0.6.1"
+      ],
+      "extras": [],
+      "name": "pyasn1_modules",
+      "python": ">=3.8",
+      "version": "0.4.2"
+    },
+    "29a202546033449413394eec897b7c5d78c3d2a1f8f04eefe7ef0a612541b2db": {
+      "dependencies": [
+        "aiohappyeyeballs>=2.5.0",
+        "aiosignal>=1.4.0",
+        "async-timeout<6.0,>=4.0; python_version < \"3.11\"",
+        "attrs>=17.3.0",
+        "frozenlist>=1.1.1",
+        "multidict<8.0,>=4.5",
+        "propcache>=0.2.0",
+        "typing_extensions>=4.4; python_version < \"3.13\"",
+        "yarl<2.0,>=1.25.1",
+        "aiodns>=3.3.0; (sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\"",
+        "Brotli>=1.2; (platform_python_implementation == \"CPython\" and sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\"",
+        "brotlicffi>=1.2; platform_python_implementation != \"CPython\" and extra == \"speedups\"",
+        "backports.zstd; (platform_python_implementation == \"CPython\" and python_version < \"3.14\" and sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\""
+      ],
+      "extras": [
+        "speedups"
+      ],
+      "name": "aiohttp",
+      "python": ">=3.10",
+      "version": "3.14.5"
+    },
+    "304787d0fe8ed095a8f6a24eb7121b12e40bd8b49018765661dda325cb9dff83": {
+      "dependencies": [
+        "decorator"
+      ],
+      "extras": [],
+      "name": "gssapi",
+      "python": ">=3.9",
+      "version": "1.12.0"
+    },
+    "314c218fe1c44487aed0e5a8425a2e2971ec3d30d1ef6bbb53e2ee033a5cbbb0": {
+      "dependencies": [
+        "click<9.0.0,>=8.4.2",
+        "filelock>=3.10.0",
+        "fsspec>=2023.5.0",
+        "hf-xet<2.0.0,>=1.6.0; platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"ARM64\" or platform_machine == \"aarch64\"",
+        "httpx2<3,>=2.0.0",
+        "packaging>=20.9",
+        "pyyaml>=5.1",
+        "tomli>=1.1.0; python_version < \"3.11\"",
+        "tqdm>=4.42.1",
+        "typing-extensions>=4.1.0",
+        "authlib>=1.8.0; extra == \"oauth\"",
+        "fastapi; extra == \"oauth\"",
+        "itsdangerous; extra == \"oauth\"",
+        "torch; extra == \"torch\"",
+        "safetensors[torch]; extra == \"torch\"",
+        "toml; extra == \"fastai\"",
+        "fastai>=2.4; extra == \"fastai\"",
+        "fastcore>=1.3.27; extra == \"fastai\"",
+        "hf-xet<2.0.0,>=1.6.0; extra == \"hf-xet\"",
+        "mcp<2.0.0,>=1.9.4; extra == \"mcp\"",
+        "authlib>=1.8.0; extra == \"testing\"",
+        "fastapi; extra == \"testing\"",
+        "itsdangerous; extra == \"testing\"",
+        "jedi; extra == \"testing\"",
+        "Jinja2; extra == \"testing\"",
+        "pytest>=8.4.2; extra == \"testing\"",
+        "pytest-cov; extra == \"testing\"",
+        "pytest-env; extra == \"testing\"",
+        "pytest-xdist; extra == \"testing\"",
+        "pytest-vcr; extra == \"testing\"",
+        "pytest-asyncio; extra == \"testing\"",
+        "pytest-rerunfailures>=16.2; extra == \"testing\"",
+        "pytest-mock; extra == \"testing\"",
+        "soundfile; extra == \"testing\"",
+        "Pillow; extra == \"testing\"",
+        "numpy; extra == \"testing\"",
+        "duckdb; python_version < \"3.15\" and extra == \"testing\"",
+        "fastapi; extra == \"testing\"",
+        "gradio>=5.0.0; extra == \"gradio\"",
+        "requests; extra == \"gradio\"",
+        "typing-extensions>=4.8.0; extra == \"typing\"",
+        "types-PyYAML; extra == \"typing\"",
+        "types-simplejson; extra == \"typing\"",
+        "types-toml; extra == \"typing\"",
+        "types-tqdm; extra == \"typing\"",
+        "types-urllib3; extra == \"typing\"",
+        "ruff>=0.9.0; extra == \"quality\"",
+        "mypy==1.15.0; extra == \"quality\"",
+        "libcst>=1.4.0; extra == \"quality\"",
+        "ty; extra == \"quality\"",
+        "authlib>=1.8.0; extra == \"all\"",
+        "fastapi; extra == \"all\"",
+        "itsdangerous; extra == \"all\"",
+        "jedi; extra == \"all\"",
+        "Jinja2; extra == \"all\"",
+        "pytest>=8.4.2; extra == \"all\"",
+        "pytest-cov; extra == \"all\"",
+        "pytest-env; extra == \"all\"",
+        "pytest-xdist; extra == \"all\"",
+        "pytest-vcr; extra == \"all\"",
+        "pytest-asyncio; extra == \"all\"",
+        "pytest-rerunfailures>=16.2; extra == \"all\"",
+        "pytest-mock; extra == \"all\"",
+        "soundfile; extra == \"all\"",
+        "Pillow; extra == \"all\"",
+        "numpy; extra == \"all\"",
+        "duckdb; python_version < \"3.15\" and extra == \"all\"",
+        "fastapi; extra == \"all\"",
+        "ruff>=0.9.0; extra == \"all\"",
+        "mypy==1.15.0; extra == \"all\"",
+        "libcst>=1.4.0; extra == \"all\"",
+        "ty; extra == \"all\"",
+        "typing-extensions>=4.8.0; extra == \"all\"",
+        "types-PyYAML; extra == \"all\"",
+        "types-simplejson; extra == \"all\"",
+        "types-toml; extra == \"all\"",
+        "types-tqdm; extra == \"all\"",
+        "types-urllib3; extra == \"all\"",
+        "authlib>=1.8.0; extra == \"dev\"",
+        "fastapi; extra == \"dev\"",
+        "itsdangerous; extra == \"dev\"",
+        "jedi; extra == \"dev\"",
+        "Jinja2; extra == \"dev\"",
+        "pytest>=8.4.2; extra == \"dev\"",
+        "pytest-cov; extra == \"dev\"",
+        "pytest-env; extra == \"dev\"",
+        "pytest-xdist; extra == \"dev\"",
+        "pytest-vcr; extra == \"dev\"",
+        "pytest-asyncio; extra == \"dev\"",
+        "pytest-rerunfailures>=16.2; extra == \"dev\"",
+        "pytest-mock; extra == \"dev\"",
+        "soundfile; extra == \"dev\"",
+        "Pillow; extra == \"dev\"",
+        "numpy; extra == \"dev\"",
+        "duckdb; python_version < \"3.15\" and extra == \"dev\"",
+        "fastapi; extra == \"dev\"",
+        "ruff>=0.9.0; extra == \"dev\"",
+        "mypy==1.15.0; extra == \"dev\"",
+        "libcst>=1.4.0; extra == \"dev\"",
+        "ty; extra == \"dev\"",
+        "typing-extensions>=4.8.0; extra == \"dev\"",
+        "types-PyYAML; extra == \"dev\"",
+        "types-simplejson; extra == \"dev\"",
+        "types-toml; extra == \"dev\"",
+        "types-tqdm; extra == \"dev\"",
+        "types-urllib3; extra == \"dev\""
+      ],
+      "extras": [
+        "oauth",
+        "torch",
+        "fastai",
+        "hf-xet",
+        "mcp",
+        "testing",
+        "gradio",
+        "typing",
+        "quality",
+        "all",
+        "dev"
+      ],
+      "name": "huggingface_hub",
+      "python": ">=3.10.0",
+      "version": "2.4.0"
+    },
+    "314e70bf95da987ebf2c6850846473fa39c64f08def05e34eab2c07c543b66e3": {
+      "dependencies": [
+        "docopt",
+        "requests>=2.7.0",
+        "six>=1.9.0",
+        "fastavro>=0.21.19; extra == \"avro\"",
+        "requests-kerberos>=0.7.0; extra == \"kerberos\"",
+        "fastavro>=0.21.19; extra == \"dataframe\"",
+        "pandas>=0.14.1; extra == \"dataframe\""
+      ],
+      "extras": [
+        "avro",
+        "kerberos",
+        "dataframe"
+      ],
+      "name": "hdfs",
+      "python": "",
+      "version": "2.7.3"
+    },
+    "31572a00ede4d404fc41d2b348a4aa664e011771bbd9decf7acbae8619714a09": {
+      "dependencies": [
+        "pytest ; extra == 'tests'"
+      ],
+      "extras": [
+        "tests"
+      ],
+      "name": "hf-xet",
+      "python": ">=3.8",
+      "version": "1.8.0"
+    },
+    "31c1a10b19b8fc47167e242c9031b7ccdcbd22ffba01303da836b9955fed170b": {
+      "dependencies": [
+        "azure-core>=1.37.0",
+        "cryptography>=2.1.4",
+        "typing-extensions>=4.6.0",
+        "isodate>=0.6.1",
+        "azure-core[aio]>=1.37.0; extra == \"aio\"",
+        "azure-storage-extensions<1.0.0,>=0.1.0; extra == \"ext-checksums\""
+      ],
+      "extras": [
+        "aio",
+        "ext-checksums"
+      ],
+      "name": "azure-storage-blob",
+      "python": ">=3.10",
+      "version": "12.31.1"
+    },
+    "36ef5cc277e2e4d09f5bc43a619ac2bd1511439a4983fab408ea16a179b073d9": {
+      "dependencies": [
+        "pytest!=8.1.*,>=6; extra == \"test\"",
+        "virtualenv>=13.0.0; extra == \"test\"",
+        "wheel>=0.44.0; extra == \"test\"",
+        "pip>=19.1; extra == \"test\"",
+        "packaging>=26.3; extra == \"test\"",
+        "jaraco.envs>=2.2; extra == \"test\"",
+        "pytest-xdist>=3; extra == \"test\"",
+        "jaraco.path>=3.7.2; extra == \"test\"",
+        "build[virtualenv]>=1.0.3; extra == \"test\"",
+        "filelock>=3.4.0; extra == \"test\"",
+        "ini2toml[lite]>=0.14; extra == \"test\"",
+        "tomli-w>=1.0.0; extra == \"test\"",
+        "pytest-timeout; extra == \"test\"",
+        "pytest-perf; sys_platform != \"cygwin\" and extra == \"test\"",
+        "jaraco.develop>=7.21; (python_version >= \"3.9\" and sys_platform != \"cygwin\") and extra == \"test\"",
+        "pytest-home>=0.5; extra == \"test\"",
+        "pytest-subprocess; extra == \"test\"",
+        "pyproject-hooks!=1.1; extra == \"test\"",
+        "jaraco.test>=5.5; extra == \"test\"",
+        "sphinx>=3.5; extra == \"doc\"",
+        "jaraco.packaging>=9.3; extra == \"doc\"",
+        "rst.linker>=1.9; extra == \"doc\"",
+        "furo; extra == \"doc\"",
+        "sphinx-lint; extra == \"doc\"",
+        "jaraco.tidelift>=1.4; extra == \"doc\"",
+        "pygments-github-lexers==0.0.5; extra == \"doc\"",
+        "sphinx-favicon; extra == \"doc\"",
+        "sphinx-inline-tabs; extra == \"doc\"",
+        "sphinx-reredirects; extra == \"doc\"",
+        "sphinxcontrib-towncrier; extra == \"doc\"",
+        "sphinx-notfound-page<2,>=1; extra == \"doc\"",
+        "pyproject-hooks!=1.1; extra == \"doc\"",
+        "towncrier<24.7; extra == \"doc\"",
+        "packaging>=26.3; extra == \"core\"",
+        "more_itertools>=8.8; extra == \"core\"",
+        "jaraco.text>=3.7; extra == \"core\"",
+        "importlib_metadata>=6; python_version < \"3.10\" and extra == \"core\"",
+        "tomli>=2.0.1; python_version < \"3.11\" and extra == \"core\"",
+        "wheel>=0.43.0; extra == \"core\"",
+        "jaraco.functools>=4; extra == \"core\"",
+        "more_itertools; extra == \"core\"",
+        "pytest-checkdocs>=2.14; extra == \"check\"",
+        "pytest-ruff>=0.2.1; sys_platform != \"cygwin\" and extra == \"check\"",
+        "ruff>=0.13.0; sys_platform != \"cygwin\" and extra == \"check\"",
+        "pytest-cov; extra == \"cover\"",
+        "pytest-enabler>=3.4; extra == \"enabler\"",
+        "pytest-mypy>=1.0.1; platform_python_implementation != \"PyPy\" and extra == \"type\"",
+        "mypy==1.18.*; extra == \"type\"",
+        "importlib_metadata>=7.0.2; python_version < \"3.10\" and extra == \"type\"",
+        "jaraco.develop>=7.21; sys_platform != \"cygwin\" and extra == \"type\""
+      ],
+      "extras": [
+        "test",
+        "doc",
+        "ssl",
+        "certs",
+        "core",
+        "check",
+        "cover",
+        "enabler",
+        "type"
+      ],
+      "name": "setuptools",
+      "python": ">=3.10",
+      "version": "84.2.1"
+    },
+    "3a5758ef148f07ea4a5f62214371fd035c44d0ddf4e2403555003aaeb2499370": {
+      "dependencies": [
+        "colorama; platform_system == \"Windows\"",
+        "requests; extra == \"discord\"",
+        "envwrap; extra == \"discord\"",
+        "slack-sdk; extra == \"slack\"",
+        "envwrap; extra == \"slack\"",
+        "requests; extra == \"telegram\"",
+        "envwrap; extra == \"telegram\"",
+        "ipywidgets>=6; extra == \"notebook\""
+      ],
+      "extras": [
+        "discord",
+        "slack",
+        "telegram",
+        "notebook"
+      ],
+      "name": "tqdm",
+      "python": ">=3.8",
+      "version": "4.70.1"
+    },
+    "3b732efa0871a39f0dc8591f59fee9467a3d6676933a024efd979a5d00bb2fab": {
+      "dependencies": [],
+      "extras": [],
+      "name": "frozenlist",
+      "python": ">=3.9",
+      "version": "1.8.0"
+    },
+    "3e2b3eeddb52d5b577066011ad3dc81be9c3ec9c19d373472d8a093d9db5f63f": {
+      "dependencies": [
+        "decorator"
+      ],
+      "extras": [],
+      "name": "gssapi",
+      "python": ">=3.9",
+      "version": "1.12.0"
+    },
+    "3e4547329e9a45b760d6d9c5664aea5800bd5c4fbf59270b8b01ae4eedb4170d": {
+      "dependencies": [],
+      "extras": [],
+      "name": "google-crc32c",
+      "python": ">=3.10",
+      "version": "1.9.0"
+    },
+    "3fee511340c9a579857117a5a374e44ab03ed794b0c6e48849d33238b86c4624": {
+      "dependencies": [],
+      "extras": [],
+      "name": "protobuf",
+      "python": ">=3.10",
+      "version": "7.36.2"
+    },
+    "41585cedc64854d07aa08956d8a2a5ee33a123e6c0379f927a560fb50bd30145": {
+      "dependencies": [
+        "urllib3>=2.2.2",
+        "typing_extensions>=4.6.0; python_version < \"3.12\"",
+        "fastimport; extra == \"fastimport\"",
+        "urllib3>=2.2.2; extra == \"https\"",
+        "gpg; extra == \"pgp\"",
+        "pysequoia>=0.1.35; extra == \"sequoia\"",
+        "paramiko; extra == \"paramiko\"",
+        "rich; extra == \"colordiff\"",
+        "ruff==0.17.3; extra == \"dev\"",
+        "mypy==2.4.1; extra == \"dev\"",
+        "dissolve>=0.1.1; extra == \"dev\"",
+        "codespell==2.4.3; extra == \"dev\"",
+        "hypothesis>=6; extra == \"hypothesis\"",
+        "merge3; extra == \"merge\"",
+        "atheris; extra == \"fuzzing\"",
+        "patiencediff; extra == \"patiencediff\"",
+        "munkres; extra == \"range-diff\"",
+        "aiohttp; extra == \"aiohttp\"",
+        "sha1dc; extra == \"sha1dc\""
+      ],
+      "extras": [
+        "fastimport",
+        "https",
+        "pgp",
+        "sequoia",
+        "paramiko",
+        "colordiff",
+        "dev",
+        "hypothesis",
+        "merge",
+        "fuzzing",
+        "patiencediff",
+        "range-diff",
+        "aiohttp",
+        "sha1dc"
+      ],
+      "name": "dulwich",
+      "python": ">=3.10",
+      "version": "1.2.22"
+    },
+    "42576b9bbffa117aae969d81c00852b4d574114283ba890464fadb405cf0774d": {
+      "dependencies": [
+        "pytest ; extra == 'tests'"
+      ],
+      "extras": [
+        "tests"
+      ],
+      "name": "hf-xet",
+      "python": ">=3.8",
+      "version": "1.8.0"
+    },
+    "43e760578d3c48bdc3d15ac399e5d1cb390c50be48a0ceaacac074c93a21db1d": {
+      "dependencies": [
+        "requests>=2.21.0",
+        "typing-extensions>=4.6.0",
+        "aiohttp>=3.0; extra == \"aio\"",
+        "opentelemetry-api~=1.26; extra == \"tracing\""
+      ],
+      "extras": [
+        "aio",
+        "tracing"
+      ],
+      "name": "azure-core",
+      "python": ">=3.10",
+      "version": "1.41.0"
+    },
+    "4685ef55bf2b588041511c2da78baf592391aabbc86a4b58d60f9891b2c7a113": {
+      "dependencies": [
+        "attrs>=22.2.0",
+        "rpds-py>=0.7.0",
+        "typing-extensions>=4.4.0; python_version < '3.13'"
+      ],
+      "extras": [],
+      "name": "referencing",
+      "python": ">=3.10",
+      "version": "0.37.0"
+    },
+    "47d5994749fc90788c14ea3eb7563500445cbae61fba122cbf8192c9734c3233": {
+      "dependencies": [
+        "google-api-core<3.0.0,>=2.28.0",
+        "google-auth!=2.24.0,!=2.25.0,<3.0.0,>=2.14.1",
+        "grpcio<2.0.0,>=1.59.0; extra == \"grpc\"",
+        "grpcio<2.0.0,>=1.75.1; python_version >= \"3.14\" and extra == \"grpc\"",
+        "grpcio-status<2.0.0,>=1.59.0; extra == \"grpc\"",
+        "grpcio-status<2.0.0,>=1.75.1; python_version >= \"3.14\" and extra == \"grpc\""
+      ],
+      "extras": [
+        "grpc"
+      ],
+      "name": "google-cloud-core",
+      "python": ">=3.10",
+      "version": "2.8.0"
+    },
+    "4ab516f59c99f77b64159925a070e08952b919aef99d8ead02755639f2a6de7b": {
+      "dependencies": [
+        "aiohappyeyeballs>=2.5.0",
+        "aiosignal>=1.4.0",
+        "async-timeout<6.0,>=4.0; python_version < \"3.11\"",
+        "attrs>=17.3.0",
+        "frozenlist>=1.1.1",
+        "multidict<8.0,>=4.5",
+        "propcache>=0.2.0",
+        "typing_extensions>=4.4; python_version < \"3.13\"",
+        "yarl<2.0,>=1.25.1",
+        "aiodns>=3.3.0; (sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\"",
+        "Brotli>=1.2; (platform_python_implementation == \"CPython\" and sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\"",
+        "brotlicffi>=1.2; platform_python_implementation != \"CPython\" and extra == \"speedups\"",
+        "backports.zstd; (platform_python_implementation == \"CPython\" and python_version < \"3.14\" and sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\""
+      ],
+      "extras": [
+        "speedups"
+      ],
+      "name": "aiohttp",
+      "python": ">=3.10",
+      "version": "3.14.5"
+    },
+    "4bab4682e60b3f10095bcf98d0545c0e1156480db48cc84f8a0f77774678f5c8": {
+      "dependencies": [
+        "idna>=2.0",
+        "multidict>=4.0",
+        "propcache>=0.2.1"
+      ],
+      "extras": [],
+      "name": "yarl",
+      "python": ">=3.10",
+      "version": "1.25.1"
+    },
+    "4d9e76c9a9bb4ff0cc899113045b8c35810f70dee6cc979abbe6edfa73bca1a8": {
+      "dependencies": [],
+      "extras": [],
+      "name": "pycparser",
+      "python": ">=3.11",
+      "version": "3.12"
+    },
+    "4e3b6d1649c641286df719f09f49960d0be499dfd502c916e156144fc2e5c522": {
+      "dependencies": [
+        "cffi>=2.0.0 ; platform_python_implementation != 'PyPy'",
+        "typing-extensions>=4.13.2 ; python_full_version < '3.11'",
+        "bcrypt>=3.1.5 ; extra == 'ssh'"
+      ],
+      "extras": [
+        "ssh"
+      ],
+      "name": "cryptography",
+      "python": ">=3.9, !=3.9.0, !=3.9.1",
+      "version": "50.0.2"
+    },
+    "4ed66504e59ee1f2391d40babeb7a162c281ed6f1bb8759e9439051f80fec268": {
+      "dependencies": [],
+      "extras": [],
+      "name": "protobuf",
+      "python": ">=3.10",
+      "version": "7.36.2"
+    },
+    "5221ad0242906a2af1cbe1390712d0787e49baebad464c58777076a5f020398f": {
+      "dependencies": [],
+      "extras": [],
+      "name": "propcache",
+      "python": ">=3.10",
+      "version": "0.5.4"
+    },
+    "53e25fcb67bc0e05c7db6e98f95b4dc72907982b6f35314da5952f6b33cf7895": {
+      "dependencies": [],
+      "extras": [],
+      "name": "PyYAML",
+      "python": ">=3.10",
+      "version": "6.0.4"
+    },
+    "5909426ffeaf28506962b9a6c1bc923f6a00865dc35f6168dabe9a5d65267ed4": {
+      "dependencies": [],
+      "extras": [],
+      "name": "h11",
+      "python": ">=3.8",
+      "version": "0.16.0"
+    },
+    "5b831dd8841a3fbe043267d3e39e36f000383a8a3389361c5b7fc998bd00e231": {
+      "dependencies": [],
+      "extras": [],
+      "name": "rpds-py",
+      "python": ">=3.11",
+      "version": "2026.9.1"
+    },
+    "5bab0bbd4cc2fdb9a698d5295aad48dc988e1607b5fbbf3e9090208d3a995044": {
+      "dependencies": [],
+      "extras": [],
+      "name": "rpds-py",
+      "python": ">=3.11",
+      "version": "2026.9.1"
+    },
+    "63cb4e5ec8e1fbb7ed78045a228bb594130bcc2c6d77a4ae8bb8d86bd6640181": {
+      "dependencies": [
+        "decorator"
+      ],
+      "extras": [],
+      "name": "gssapi",
+      "python": ">=3.9",
+      "version": "1.12.0"
+    },
+    "6486c1374148ca704e166f4e25044c2d6af4bcf50914f361bbe154db613d8615": {
+      "dependencies": [
+        "protobuf<8.0.0,>=6.33.5",
+        "grpcio<2.0.0,>=1.59.0; extra == \"grpc\""
+      ],
+      "extras": [
+        "grpc"
+      ],
+      "name": "googleapis-common-protos",
+      "python": ">=3.10",
+      "version": "1.76.0"
+    },
+    "6586d1eae0ee70b9146554755f80858520de0044db25fe6d5bb7daa487ed6fcb": {
+      "dependencies": [],
+      "extras": [],
+      "name": "jmespath",
+      "python": ">=3.9",
+      "version": "1.1.0"
+    },
+    "65e085d4571847e434728d0a0d522a200c09c9f6575a7bd9531d7c498e059fb9": {
+      "dependencies": [
+        "anyio>=4.10; sys_platform != 'emscripten'",
+        "httpcore2==2.16.2; sys_platform != 'emscripten'",
+        "httpx2-jsfetch; sys_platform == 'emscripten' and python_version >= '3.12'",
+        "idna>=3.18",
+        "truststore>=0.10; sys_platform != 'emscripten'",
+        "typing-extensions>=4.5.0; python_version < '3.13'",
+        "brotli>=1.2.0; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+        "brotlicffi>=1.2.0.2; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+        "click>=8.4.2; extra == 'cli'",
+        "pygments==2.*; extra == 'cli'",
+        "rich<16,>=10; extra == 'cli'",
+        "h2<5,>=3; extra == 'http2'",
+        "socksio==1.*; extra == 'socks'",
+        "wsproto>=1.2; extra == 'ws'",
+        "backports-zstd>=1.0.0; (python_version <= '3.13') and extra == 'zstd'"
+      ],
+      "extras": [
+        "brotli",
+        "cli",
+        "http2",
+        "socks",
+        "ws",
+        "zstd"
+      ],
+      "name": "httpx2",
+      "python": ">=3.11",
+      "version": "2.16.2"
+    },
+    "6735be94c6591189cbead6ddc345236ef88f212e062941f4394382b56370058b": {
+      "dependencies": [],
+      "extras": [],
+      "name": "pyasn1",
+      "python": ">=3.8",
+      "version": "0.6.5"
+    },
+    "6c06961fde24f3f847939e288b8e6398973752c358a58cdc067115f8fe87a35d": {
+      "dependencies": [],
+      "extras": [],
+      "name": "aiohappyeyeballs",
+      "python": ">=3.10",
+      "version": "2.7.1"
+    },
+    "712214e38d96867f2da5ceac6a1c6cb5652e01e4f398f63c1bffdfe7262c4edb": {
+      "dependencies": [],
+      "extras": [],
+      "name": "frozenlist",
+      "python": ">=3.9",
+      "version": "1.8.0"
+    },
+    "7123bebb7e015332260e23440f5dbf77da6a21fd386855ef304c368047209e8b": {
+      "dependencies": [
+        "pycparser; implementation_name != \"PyPy\""
+      ],
+      "extras": [],
+      "name": "cffi",
+      "python": ">=3.10",
+      "version": "2.1.1"
+    },
+    "715d319fb5da823af5c506268a8a2dbf4d31741a1cf85fc6405b12277e8cbb39": {
+      "dependencies": [
+        "pytest ; extra == 'tests'"
+      ],
+      "extras": [
+        "tests"
+      ],
+      "name": "hf-xet",
+      "python": ">=3.8",
+      "version": "1.8.0"
+    },
+    "72105b78b0d7248940a7501b199ed4befc2aa59112225d77d0e8ca11bfe5c59d": {
+      "dependencies": [
+        "jsonschema",
+        "requests",
+        "jsonschema; extra == \"all\"",
+        "requests; extra == \"all\"",
+        "pytest>=4.6.2; extra == \"all\"",
+        "docker==5.0.1; extra == \"all\"",
+        "boto3>=1.33.0; extra == \"all\"",
+        "pytest>=4.6.2; extra == \"tests\"",
+        "docker==5.0.1; extra == \"docker\"",
+        "boto3>=1.33.0; extra == \"ecr\""
+      ],
+      "extras": [
+        "all",
+        "tests",
+        "docker",
+        "ecr"
+      ],
+      "name": "oras",
+      "python": "",
+      "version": "0.2.44"
+    },
+    "73c245f8a3e913ecc9f9a698213b59d9714754a825990bd8474f6fa3463e1a04": {
+      "dependencies": [
+        "pyasn1-modules>=0.2.1",
+        "cryptography>=38.0.3; python_version < \"3.14\"",
+        "cryptography>=41.0.5; python_version >= \"3.14\"",
+        "cryptography>=38.0.3; python_version < \"3.14\" and extra == \"cryptography\"",
+        "cryptography>=41.0.5; python_version >= \"3.14\" and extra == \"cryptography\"",
+        "cryptography>=38.0.3; python_version < \"3.14\" and extra == \"pyopenssl\"",
+        "cryptography>=41.0.5; python_version >= \"3.14\" and extra == \"pyopenssl\"",
+        "aiohttp<4.0.0,>=3.8.0; python_version < \"3.14\" and extra == \"aiohttp\"",
+        "aiohttp<4.0.0,>=3.9.0; python_version >= \"3.14\" and extra == \"aiohttp\"",
+        "requests<3.0.0,>=2.30.0; extra == \"aiohttp\"",
+        "cryptography>=38.0.3; python_version < \"3.14\" and extra == \"enterprise-cert\"",
+        "cryptography>=41.0.5; python_version >= \"3.14\" and extra == \"enterprise-cert\"",
+        "pyjwt>=2.0; extra == \"pyjwt\"",
+        "pyu2f>=0.1.5; extra == \"reauth\"",
+        "requests<3.0.0,>=2.30.0; extra == \"requests\"",
+        "grpcio<2.0.0,>=1.59.0; python_version < \"3.14\" and extra == \"testing\"",
+        "grpcio<2.0.0,>=1.75.1; python_version >= \"3.14\" and extra == \"testing\"",
+        "flask; extra == \"testing\"",
+        "freezegun; extra == \"testing\"",
+        "pyjwt>=2.0; extra == \"testing\"",
+        "pytest; extra == \"testing\"",
+        "pytest-cov; extra == \"testing\"",
+        "pytest-localserver; extra == \"testing\"",
+        "pyu2f>=0.1.5; extra == \"testing\"",
+        "responses; extra == \"testing\"",
+        "urllib3<3.0.0,>=1.26.15; extra == \"testing\"",
+        "packaging>=20.0; extra == \"testing\"",
+        "aiohttp<4.0.0,>=3.8.0; python_version < \"3.14\" and extra == \"testing\"",
+        "aiohttp<4.0.0,>=3.9.0; python_version >= \"3.14\" and extra == \"testing\"",
+        "requests<3.0.0,>=2.30.0; extra == \"testing\"",
+        "aioresponses; extra == \"testing\"",
+        "pytest-asyncio; extra == \"testing\"",
+        "urllib3<3.0.0,>=1.26.15; extra == \"urllib3\"",
+        "packaging>=20.0; extra == \"urllib3\"",
+        "grpcio<2.0.0,>=1.59.0; python_version < \"3.14\" and extra == \"grpc\"",
+        "grpcio<2.0.0,>=1.75.1; python_version >= \"3.14\" and extra == \"grpc\""
+      ],
+      "extras": [
+        "cryptography",
+        "pyopenssl",
+        "aiohttp",
+        "enterprise-cert",
+        "pyjwt",
+        "reauth",
+        "requests",
+        "testing",
+        "urllib3",
+        "rsa",
+        "grpc"
+      ],
+      "name": "google-auth",
+      "python": ">=3.10",
+      "version": "2.63.1"
+    },
+    "75147fff44127f10012be008a9e16e857d3ac7671aa8a80c61e8995cd149e811": {
+      "dependencies": [
+        "attrs>=22.2.0",
+        "jsonschema-specifications>=2023.03.6",
+        "referencing>=0.28.4",
+        "rpds-py>=0.25.0",
+        "fqdn; extra == 'format'",
+        "idna; extra == 'format'",
+        "isoduration; extra == 'format'",
+        "jsonpointer>1.13; extra == 'format'",
+        "rfc3339-validator; extra == 'format'",
+        "rfc3987; extra == 'format'",
+        "uri-template; extra == 'format'",
+        "webcolors>=1.11; extra == 'format'",
+        "fqdn; extra == 'format-nongpl'",
+        "idna; extra == 'format-nongpl'",
+        "isoduration; extra == 'format-nongpl'",
+        "jsonpointer>1.13; extra == 'format-nongpl'",
+        "rfc3339-validator; extra == 'format-nongpl'",
+        "rfc3986-validator>0.1.0; extra == 'format-nongpl'",
+        "rfc3987-syntax>=1.1.0; extra == 'format-nongpl'",
+        "uri-template; extra == 'format-nongpl'",
+        "webcolors>=24.6.0; extra == 'format-nongpl'"
+      ],
+      "extras": [
+        "format",
+        "format-nongpl"
+      ],
+      "name": "jsonschema",
+      "python": ">=3.10",
+      "version": "4.26.0"
+    },
+    "78e321eca9b64e3feab6295a7844d76c7b69f10a4049163c8013b1524e7322e2": {
+      "dependencies": [],
+      "extras": [],
+      "name": "click",
+      "python": ">=3.10",
+      "version": "8.5.1"
+    },
+    "7a6269e04ae9d86d74e6893f3abc027ce7ec4a25803122e67fb19746921f8db2": {
+      "dependencies": [
+        "cffi~=1.17; (platform_python_implementation != \"PyPy\" and python_version < \"3.14\") and extra == \"cffi\"",
+        "cffi>=2.0.0b; (platform_python_implementation != \"PyPy\" and python_version >= \"3.14\") and extra == \"cffi\""
+      ],
+      "extras": [
+        "cffi"
+      ],
+      "name": "zstandard",
+      "python": ">=3.9",
+      "version": "0.25.0"
+    },
+    "7ed7a23a71123c566393068331379494d1a90d84ce3702b8ca78c8a679b2acd2": {
+      "dependencies": [
+        "idna>=2.0",
+        "multidict>=4.0",
+        "propcache>=0.2.1"
+      ],
+      "extras": [],
+      "name": "yarl",
+      "python": ">=3.10",
+      "version": "1.25.1"
+    },
+    "82ee533e8a49f8239e310d9926b4330470208f844e7a0fa6e1da2001185cc1b7": {
+      "dependencies": [
+        "brotli>=1.2.0; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+        "brotlicffi>=1.2.0.0; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+        "h2<5,>=4; extra == 'h2'",
+        "pysocks!=1.5.7,<2.0,>=1.5.6; extra == 'socks'",
+        "backports-zstd>=1.0.0; (python_version < '3.14') and extra == 'zstd'"
+      ],
+      "extras": [
+        "brotli",
+        "h2",
+        "socks",
+        "zstd"
+      ],
+      "name": "urllib3",
+      "python": ">=3.10",
+      "version": "2.8.0"
+    },
+    "89c862ac7e5f10b2d7c7dfdc589a75c33b6a622b188f6dc9a2d0fd203d5854b4": {
+      "dependencies": [],
+      "extras": [],
+      "name": "krb5",
+      "python": ">=3.9",
+      "version": "0.10.0"
+    },
+    "92d3b37a325a245a3fc786a1a11032953b3dfeca4913c77e6648a6299d295718": {
+      "dependencies": [
+        "cffi~=1.17; (platform_python_implementation != \"PyPy\" and python_version < \"3.14\") and extra == \"cffi\"",
+        "cffi>=2.0.0b; (platform_python_implementation != \"PyPy\" and python_version >= \"3.14\") and extra == \"cffi\""
+      ],
+      "extras": [
+        "cffi"
+      ],
+      "name": "zstandard",
+      "python": ">=3.9",
+      "version": "0.25.0"
+    },
+    "93ecfcca909d0e47d47a1fb4937665faadc11ba0ff1dbd66839252a2e0f1afab": {
+      "dependencies": [
+        "cffi~=1.17; (platform_python_implementation != \"PyPy\" and python_version < \"3.14\") and extra == \"cffi\"",
+        "cffi>=2.0.0b; (platform_python_implementation != \"PyPy\" and python_version >= \"3.14\") and extra == \"cffi\""
+      ],
+      "extras": [
+        "cffi"
+      ],
+      "name": "zstandard",
+      "python": ">=3.9",
+      "version": "0.25.0"
+    },
+    "9445a25aba9a475d42caa76f196e18f30433b8f0d01a372ae6f74ed54b6d113c": {
+      "dependencies": [],
+      "extras": [],
+      "name": "truststore",
+      "python": ">= 3.10",
+      "version": "0.10.5"
+    },
+    "95553d712c656ca0764d77fe09cd4a19da99dcc9f3c4209e0fc3093c8a7a7075": {
+      "dependencies": [
+        "aiohappyeyeballs>=2.5.0",
+        "aiosignal>=1.4.0",
+        "async-timeout<6.0,>=4.0; python_version < \"3.11\"",
+        "attrs>=17.3.0",
+        "frozenlist>=1.1.1",
+        "multidict<8.0,>=4.5",
+        "propcache>=0.2.0",
+        "typing_extensions>=4.4; python_version < \"3.13\"",
+        "yarl<2.0,>=1.25.1",
+        "aiodns>=3.3.0; (sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\"",
+        "Brotli>=1.2; (platform_python_implementation == \"CPython\" and sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\"",
+        "brotlicffi>=1.2; platform_python_implementation != \"CPython\" and extra == \"speedups\"",
+        "backports.zstd; (platform_python_implementation == \"CPython\" and python_version < \"3.14\" and sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\""
+      ],
+      "extras": [
+        "speedups"
+      ],
+      "name": "aiohttp",
+      "python": ">=3.10",
+      "version": "3.14.5"
+    },
+    "9b4b51a624db02a2e8679edc567e9e3923e52937e7446af6b69e4dc868d96399": {
+      "dependencies": [
+        "urllib3>=2.2.2",
+        "typing_extensions>=4.6.0; python_version < \"3.12\"",
+        "fastimport; extra == \"fastimport\"",
+        "urllib3>=2.2.2; extra == \"https\"",
+        "gpg; extra == \"pgp\"",
+        "pysequoia>=0.1.35; extra == \"sequoia\"",
+        "paramiko; extra == \"paramiko\"",
+        "rich; extra == \"colordiff\"",
+        "ruff==0.17.3; extra == \"dev\"",
+        "mypy==2.4.1; extra == \"dev\"",
+        "dissolve>=0.1.1; extra == \"dev\"",
+        "codespell==2.4.3; extra == \"dev\"",
+        "hypothesis>=6; extra == \"hypothesis\"",
+        "merge3; extra == \"merge\"",
+        "atheris; extra == \"fuzzing\"",
+        "patiencediff; extra == \"patiencediff\"",
+        "munkres; extra == \"range-diff\"",
+        "aiohttp; extra == \"aiohttp\"",
+        "sha1dc; extra == \"sha1dc\""
+      ],
+      "extras": [
+        "fastimport",
+        "https",
+        "pgp",
+        "sequoia",
+        "paramiko",
+        "colordiff",
+        "dev",
+        "hypothesis",
+        "merge",
+        "fuzzing",
+        "patiencediff",
+        "range-diff",
+        "aiohttp",
+        "sha1dc"
+      ],
+      "name": "dulwich",
+      "python": ">=3.10",
+      "version": "1.2.22"
+    },
+    "9c66c8ad4ffbcc9d4df2047fd8e9a6d9d5dc5212fa874c14d581249d172eba72": {
+      "dependencies": [
+        "cryptography>=39.0.0",
+        "typing-extensions>=4.5.0"
+      ],
+      "extras": [],
+      "name": "jwcrypto",
+      "python": ">=3.9",
+      "version": "1.6.2"
+    },
+    "9cda5eb390499b4264a44d85e3287e9e0632c7c1d7edfb8cd26b0d0379de4ba2": {
+      "dependencies": [
+        "charset_normalizer<4,>=2",
+        "idna<4,>=2.5",
+        "urllib3<3,>=1.26",
+        "certifi>=2023.5.7",
+        "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+        "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+      ],
+      "extras": [
+        "security",
+        "socks",
+        "use-chardet-on-py3"
+      ],
+      "name": "requests",
+      "python": ">=3.10",
+      "version": "2.34.2"
+    },
+    "9f367e4953eab1a7104be327acb7dca06ae9b492fdf5faafd7d4ca98c7384541": {
+      "dependencies": [],
+      "extras": [],
+      "name": "krb5",
+      "python": ">=3.9",
+      "version": "0.10.0"
+    },
+    "a41f253d73b84f62c47f60a893402de2dcb5208ef5a58e008b286d24ea8a23f8": {
+      "dependencies": [
+        "botocore<2.0a.0,>=1.37.4",
+        "botocore[crt]<2.0a.0,>=1.37.4; extra == \"crt\""
+      ],
+      "extras": [
+        "crt"
+      ],
+      "name": "s3transfer",
+      "python": ">= 3.10",
+      "version": "0.19.3"
+    },
+    "a4eea72fbab349658f7dcd0433dc7ce358e0649224d5fb753eaf0f1afe3828ca": {
+      "dependencies": [],
+      "extras": [
+        "unicode-backport"
+      ],
+      "name": "charset-normalizer",
+      "python": ">=3.7",
+      "version": "3.5.3"
+    },
+    "a535b3411906ee269d941b6e43a3e167d3dd6746929802fb287f9d1f5acccb09": {
+      "dependencies": [],
+      "extras": [],
+      "name": "packaging",
+      "python": ">=3.10",
+      "version": "26.4"
+    },
+    "a5a7ba76c6c0b6e2cb5090fcfe5e6a01dff0c275a53386f474563457867bdf1f": {
+      "dependencies": [],
+      "extras": [],
+      "name": "rpds-py",
+      "python": ">=3.11",
+      "version": "2026.9.1"
+    },
+    "a81386d68fa1c48b0e93f28558477bc1ff466822033b0658524d59a5d5a507a1": {
+      "dependencies": [],
+      "extras": [],
+      "name": "PyYAML",
+      "python": ">=3.10",
+      "version": "6.0.4"
+    },
+    "a8376455543318d555564f2d58e3dadd456071130678d208ffee3854b625ba28": {
+      "dependencies": [
+        "pytest ; extra == 'tests'"
+      ],
+      "extras": [
+        "tests"
+      ],
+      "name": "hf-xet",
+      "python": ">=3.8",
+      "version": "1.8.0"
+    },
+    "a99129ba2d61ae9036fd1b4343f279e15a8799f1b7245fd959d037bd4754671f": {
+      "dependencies": [
+        "adlfs; extra == 'abfs'",
+        "adlfs; extra == 'adl'",
+        "pyarrow>=1; extra == 'arrow'",
+        "dask; extra == 'dask'",
+        "distributed; extra == 'dask'",
+        "pre-commit; extra == 'dev'",
+        "ruff>=0.5; extra == 'dev'",
+        "numpydoc; extra == 'doc'",
+        "sphinx; extra == 'doc'",
+        "sphinx-design; extra == 'doc'",
+        "sphinx-rtd-theme; extra == 'doc'",
+        "yarl; extra == 'doc'",
+        "dropbox; extra == 'dropbox'",
+        "dropboxdrivefs; extra == 'dropbox'",
+        "requests; extra == 'dropbox'",
+        "adlfs; extra == 'full'",
+        "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'full'",
+        "dask; extra == 'full'",
+        "distributed; extra == 'full'",
+        "dropbox; extra == 'full'",
+        "dropboxdrivefs; extra == 'full'",
+        "fusepy; extra == 'full'",
+        "gcsfs>=2026.4.0; extra == 'full'",
+        "libarchive-c; extra == 'full'",
+        "ocifs; extra == 'full'",
+        "panel; extra == 'full'",
+        "paramiko; extra == 'full'",
+        "pyarrow>=1; extra == 'full'",
+        "pygit2; extra == 'full'",
+        "requests; extra == 'full'",
+        "s3fs>=2026.6.0; extra == 'full'",
+        "smbprotocol; extra == 'full'",
+        "tqdm; extra == 'full'",
+        "fusepy; extra == 'fuse'",
+        "gcsfs>=2026.4.0; extra == 'gcs'",
+        "pygit2; extra == 'git'",
+        "requests; extra == 'github'",
+        "gcsfs>=2026.4.0; extra == 'gs'",
+        "panel; extra == 'gui'",
+        "pyarrow>=1; extra == 'hdfs'",
+        "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'http'",
+        "libarchive-c; extra == 'libarchive'",
+        "ocifs; extra == 'oci'",
+        "s3fs>=2026.6.0; extra == 's3'",
+        "paramiko; extra == 'sftp'",
+        "smbprotocol; extra == 'smb'",
+        "paramiko; extra == 'ssh'",
+        "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'test'",
+        "numpy; extra == 'test'",
+        "pytest; extra == 'test'",
+        "pytest-asyncio!=0.22.0; extra == 'test'",
+        "pytest-benchmark; extra == 'test'",
+        "pytest-cov; extra == 'test'",
+        "pytest-mock; extra == 'test'",
+        "pytest-recording; extra == 'test'",
+        "pytest-rerunfailures; extra == 'test'",
+        "requests; extra == 'test'",
+        "aiobotocore<3.0.0,>=2.5.4; extra == 'test-downstream'",
+        "dask[dataframe,test]; extra == 'test-downstream'",
+        "moto[server]<5,>4; extra == 'test-downstream'",
+        "pytest-timeout; extra == 'test-downstream'",
+        "xarray; extra == 'test-downstream'",
+        "zarr; extra == 'test-downstream'",
+        "adlfs; extra == 'test-full'",
+        "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'test-full'",
+        "backports-zstd; (python_version < '3.14') and extra == 'test-full'",
+        "cloudpickle; extra == 'test-full'",
+        "dask; extra == 'test-full'",
+        "distributed; extra == 'test-full'",
+        "dropbox; extra == 'test-full'",
+        "dropboxdrivefs; extra == 'test-full'",
+        "fastparquet; extra == 'test-full'",
+        "fusepy; extra == 'test-full'",
+        "gcsfs>=2026.4.0; extra == 'test-full'",
+        "jinja2; extra == 'test-full'",
+        "kerchunk; extra == 'test-full'",
+        "libarchive-c; extra == 'test-full'",
+        "lz4; extra == 'test-full'",
+        "notebook; extra == 'test-full'",
+        "numpy; extra == 'test-full'",
+        "ocifs; extra == 'test-full'",
+        "pandas<3.0.0; extra == 'test-full'",
+        "panel; extra == 'test-full'",
+        "paramiko; extra == 'test-full'",
+        "pyarrow>=1; extra == 'test-full'",
+        "pyftpdlib; extra == 'test-full'",
+        "pygit2; extra == 'test-full'",
+        "pytest; extra == 'test-full'",
+        "pytest-asyncio!=0.22.0; extra == 'test-full'",
+        "pytest-benchmark; extra == 'test-full'",
+        "pytest-cov; extra == 'test-full'",
+        "pytest-mock; extra == 'test-full'",
+        "pytest-recording; extra == 'test-full'",
+        "pytest-rerunfailures; extra == 'test-full'",
+        "python-snappy; extra == 'test-full'",
+        "requests; extra == 'test-full'",
+        "s3fs>=2026.6.0; extra == 'test-full'",
+        "smbprotocol; extra == 'test-full'",
+        "tqdm; extra == 'test-full'",
+        "urllib3; extra == 'test-full'",
+        "zarr<3.2.0; extra == 'test-full'",
+        "zstandard; (python_version < '3.14') and extra == 'test-full'",
+        "tqdm; extra == 'tqdm'"
+      ],
+      "extras": [
+        "abfs",
+        "adl",
+        "arrow",
+        "dask",
+        "dev",
+        "doc",
+        "dropbox",
+        "entrypoints",
+        "full",
+        "fuse",
+        "gcs",
+        "git",
+        "github",
+        "gs",
+        "gui",
+        "hdfs",
+        "http",
+        "libarchive",
+        "oci",
+        "s3",
+        "sftp",
+        "smb",
+        "ssh",
+        "test",
+        "test-downstream",
+        "test-full",
+        "tqdm"
+      ],
+      "name": "fsspec",
+      "python": ">=3.10",
+      "version": "2026.9.0"
+    },
+    "a9fefab8785ec448f89a4d8e998fc2e8c897ef451cb79d333396f7dc79d54abd": {
+      "dependencies": [
+        "typing_extensions>=4.0; python_version < \"3.11\"",
+        "cryptography>=3.4.0; extra == \"crypto\""
+      ],
+      "extras": [
+        "crypto"
+      ],
+      "name": "PyJWT",
+      "python": ">=3.9",
+      "version": "2.14.0"
+    },
+    "acdbb632b7d57d1882e12fe2a0ddc9bc021a2dee01e3c1163a75e495c175298c": {
+      "dependencies": [
+        "aiohappyeyeballs>=2.5.0",
+        "aiosignal>=1.4.0",
+        "async-timeout<6.0,>=4.0; python_version < \"3.11\"",
+        "attrs>=17.3.0",
+        "frozenlist>=1.1.1",
+        "multidict<8.0,>=4.5",
+        "propcache>=0.2.0",
+        "typing_extensions>=4.4; python_version < \"3.13\"",
+        "yarl<2.0,>=1.25.1",
+        "aiodns>=3.3.0; (sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\"",
+        "Brotli>=1.2; (platform_python_implementation == \"CPython\" and sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\"",
+        "brotlicffi>=1.2; platform_python_implementation != \"CPython\" and extra == \"speedups\"",
+        "backports.zstd; (platform_python_implementation == \"CPython\" and python_version < \"3.14\" and sys_platform != \"android\" and sys_platform != \"ios\") and extra == \"speedups\""
+      ],
+      "extras": [
+        "speedups"
+      ],
+      "name": "aiohttp",
+      "python": ">=3.10",
+      "version": "3.14.5"
+    },
+    "ae0ee3bab20eda5bac76b79b440dbdced94f012a7d451e36c014d1e21a1845f8": {
+      "dependencies": [
+        "pycparser; implementation_name != \"PyPy\""
+      ],
+      "extras": [],
+      "name": "cffi",
+      "python": ">=3.10",
+      "version": "2.1.1"
+    },
+    "ae0f301da334afa249cc3f9a3d06b78d983ab649da195fa33e936115f2cd3830": {
+      "dependencies": [],
+      "extras": [],
+      "name": "isodate",
+      "python": ">=3.7",
+      "version": "0.7.2"
+    },
+    "af063bfdf5d59db346915782f4755557999e127d8d77dd30c1ff2a230e6f5da8": {
+      "dependencies": [],
+      "extras": [],
+      "name": "propcache",
+      "python": ">=3.10",
+      "version": "0.5.4"
+    },
+    "af3d2b020bf01b00e4364e33a10f890cc4093e08de3477ee5d6926867f2290a5": {
+      "dependencies": [
+        "google-auth<3.0dev,>=2.26.1",
+        "google-api-core<3.0.0dev,>=2.15.0",
+        "google-cloud-core<3.0dev,>=2.3.0",
+        "google-resumable-media>=2.7.2",
+        "requests<3.0.0dev,>=2.18.0",
+        "google-crc32c<2.0dev,>=1.0",
+        "protobuf<6.0.0dev; extra == \"protobuf\"",
+        "opentelemetry-api>=1.1.0; extra == \"tracing\""
+      ],
+      "extras": [
+        "protobuf",
+        "tracing"
+      ],
+      "name": "google-cloud-storage",
+      "python": ">=3.7",
+      "version": "2.19.0"
+    },
+    "afced7e8ea9696489b78396a36ed2da053ae03f4113476802cf6b45e8f6ae58e": {
+      "dependencies": [
+        "googleapis-common-protos<2.0.0,>=1.69.2",
+        "protobuf<8.0.0,>=6.33.5",
+        "proto-plus<2.0.0,>=1.26.1",
+        "google-auth<3.0.0,>=2.14.1",
+        "requests<3.0.0,>=2.33.0",
+        "opentelemetry-api<2.0.0,>=1.44.0",
+        "google-auth[aiohttp]<3.0.0,>=2.14.1; extra == \"async-rest\"",
+        "aiohttp>=3.13.4; extra == \"async-rest\"",
+        "grpcio<2.0.0,>=1.59.0; extra == \"grpc\"",
+        "grpcio<2.0.0,>=1.75.1; python_version >= \"3.14\" and extra == \"grpc\"",
+        "grpcio-status<2.0.0,>=1.59.0; extra == \"grpc\"",
+        "grpcio-status<2.0.0,>=1.75.1; python_version >= \"3.14\" and extra == \"grpc\"",
+        "opentelemetry-instrumentation-grpc<1.0.0,>=0.65b0; extra == \"tracing\"",
+        "opentelemetry-sdk<2.0.0,>=1.44.0; extra == \"testing\""
+      ],
+      "extras": [
+        "async-rest",
+        "grpc",
+        "tracing",
+        "testing"
+      ],
+      "name": "google-api-core",
+      "python": ">=3.10",
+      "version": "2.44.0"
+    },
+    "b1660d8b2109b0f344a5c067d040d67419005bdf6126a5a720aa28731bec272d": {
+      "dependencies": [
+        "jmespath<2.0.0,>=0.7.1",
+        "python-dateutil<3.0.0,>=2.1",
+        "urllib3!=2.2.0,<3,>=1.25.4",
+        "awscrt==0.38.0; extra == \"crt\""
+      ],
+      "extras": [
+        "crt"
+      ],
+      "name": "botocore",
+      "python": ">= 3.10",
+      "version": "1.44.12"
+    },
+    "b26e9244ccbbf6c905df882014bf4f5c8b6922f697b1761e86450c1346592c07": {
+      "dependencies": [
+        "frozenlist>=1.1.0",
+        "typing-extensions>=4.2; python_version < \"3.13\""
+      ],
+      "extras": [],
+      "name": "aiosignal",
+      "python": ">=3.9",
+      "version": "1.4.0"
+    },
+    "b2ccb703ec977babbe6d52a06726f7462315932f572b779aa2b2c6c332c7a1ba": {
+      "dependencies": [
+        "decorator"
+      ],
+      "extras": [],
+      "name": "gssapi",
+      "python": ">=3.9",
+      "version": "1.12.0"
+    },
+    "b54f3e15c47797c74d4fb2fc89b5c67bd2ab5b174413b0142b28ec254934ca78": {
+      "dependencies": [
+        "azure-core>=1.31.0",
+        "cryptography>=2.5",
+        "msal>=1.39.0",
+        "msal-extensions>=1.2.0",
+        "typing-extensions>=4.0.0"
+      ],
+      "extras": [],
+      "name": "azure-identity",
+      "python": ">=3.10",
+      "version": "1.27.0"
+    },
+    "b7e8d9e31ac4eb1d0534fc8f53ea4688bee48820dfc9d07b7ad71ef0c274cfae": {
+      "dependencies": [
+        "referencing>=0.31.0"
+      ],
+      "extras": [],
+      "name": "jsonschema-specifications",
+      "python": ">=3.9",
+      "version": "2025.9.1"
+    },
+    "b9bd00e502ad24d8e8be000584b07e30e5bd8eb56d249fd3e910a1f32db5a42f": {
+      "dependencies": [],
+      "extras": [],
+      "name": "protobuf",
+      "python": ">=3.10",
+      "version": "7.36.2"
+    },
+    "bb67d9126ac16582e40e6422145eb4cc85d14aa0d378422c78e20ed8dff0ef57": {
+      "dependencies": [
+        "ruff >= 0.16.0 ; extra == \"all\"",
+        "mypy >= 1.11.2 ; extra == \"all\"",
+        "ty >= 0.0.37 ; extra == \"all\"",
+        "pytest >= 8.3.2 ; extra == \"all\"",
+        "hypothesis >= 6.141.1 ; extra == \"all\"",
+        "coverage >= 7.10.0 ; extra == \"all\""
+      ],
+      "extras": [
+        "all"
+      ],
+      "name": "idna",
+      "python": ">=3.9",
+      "version": "3.20"
+    },
+    "bbe6dc25bc35dbe0ff0dce046fa96efaa3c3a6ced2e2b270ba0cd7223225e0db": {
+      "dependencies": [
+        "h11>=0.16",
+        "truststore>=0.10",
+        "anyio<5.0,>=4.5.0; extra == 'asyncio'",
+        "h2<5,>=3; extra == 'http2'",
+        "socksio==1.*; extra == 'socks'",
+        "trio<1.0,>=0.34.0; extra == 'trio'"
+      ],
+      "extras": [
+        "asyncio",
+        "http2",
+        "socks",
+        "trio"
+      ],
+      "name": "httpcore2",
+      "python": ">=3.11",
+      "version": "2.16.2"
+    },
+    "be7ce064ca9fa1d91d9ecbf23dd2148f417b095b2e6266ceafe72dd800b8ea9a": {
+      "dependencies": [
+        "requests<3,>=2.0.0",
+        "PyJWT[crypto]<3,>=1.0.0",
+        "cryptography<51,>=2.5",
+        "pymsalruntime<0.21,>=0.20; (python_version >= \"3.9\" and platform_system == \"Windows\") and extra == \"broker\"",
+        "pymsalruntime<0.21,>=0.20; (python_version >= \"3.9\" and platform_system == \"Darwin\") and extra == \"broker\"",
+        "pymsalruntime<0.21,>=0.20; (python_version >= \"3.9\" and platform_system == \"Linux\") and extra == \"broker\""
+      ],
+      "extras": [
+        "broker"
+      ],
+      "name": "msal",
+      "python": ">=3.9",
+      "version": "1.39.0"
+    },
+    "bf27ac2d83d8d3b7a6ca83133c7a545a46255da3c3d1b90a52c4fd2c5337095c": {
+      "dependencies": [],
+      "extras": [],
+      "name": "multidict",
+      "python": ">=3.11",
+      "version": "7.2.1"
+    },
+    "c324ccd09f5a78025c7d4b3af24bb906bb911c9d8d84d06f443932018676c365": {
+      "dependencies": [],
+      "extras": [],
+      "name": "frozenlist",
+      "python": ">=3.9",
+      "version": "1.8.0"
+    },
+    "c60033e738e59694d04a59decb4b1e012180e3fcff9b93cd144db85bb8e3ac14": {
+      "dependencies": [
+        "botocore<1.45.0,>=1.44.12",
+        "jmespath<2.0.0,>=0.7.1",
+        "s3transfer<0.20.0,>=0.19.0",
+        "botocore[crt]<2.0a0,>=1.21.0; extra == \"crt\""
+      ],
+      "extras": [
+        "crt"
+      ],
+      "name": "boto3",
+      "python": ">= 3.10",
+      "version": "1.44.12"
+    },
+    "c6d4bd2d0224ddba5b3b3d773566bffe64b9be5cf956be3e5223757ffa6e16f1": {
+      "dependencies": [
+        "packaging >= 24.0"
+      ],
+      "extras": [],
+      "name": "wheel",
+      "python": ">=3.9",
+      "version": "0.48.0"
+    },
+    "c802c9ec4cac51ab35506c5aec5c9118faf4fccb89bdbfe5cfc2dcdc5cb72a5e": {
+      "dependencies": [],
+      "extras": [],
+      "name": "propcache",
+      "python": ">=3.10",
+      "version": "0.5.4"
+    },
+    "c9d102a19412c2e9fa97f0cc4f303978ed0246244735dacebffbb57ff507a79e": {
+      "dependencies": [],
+      "extras": [],
+      "name": "propcache",
+      "python": ">=3.10",
+      "version": "0.5.4"
+    },
+    "cb0d89f2664e5ae94b951d7e2e51d22607d5c78d2867763243f13e2b7c5f3a54": {
+      "dependencies": [],
+      "extras": [],
+      "name": "typing_extensions",
+      "python": ">=3.9",
+      "version": "4.16.0"
+    },
+    "cf5a1195140c613e560391a0fffdd4e6d8985b15ea5708402065a50ec473f3fa": {
+      "dependencies": [],
+      "extras": [],
+      "name": "multidict",
+      "python": ">=3.11",
+      "version": "7.2.1"
+    },
+    "d0fea194c3813bd785de9ec350864656a5566f5be278f314794963f831649051": {
+      "dependencies": [],
+      "extras": [],
+      "name": "six",
+      "python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*",
+      "version": "1.17.0"
+    },
+    "d5fce327220d9254c16d7d87f51c62f5a4e4a89bc99a199b087837179ca907f8": {
+      "dependencies": [],
+      "extras": [],
+      "name": "certifi",
+      "python": ">=3.7",
+      "version": "2026.11.20"
+    },
+    "d643428d261047d61da32ac1216cac2a8729d97e0f412503de37e0c4eea8bf7b": {
+      "dependencies": [
+        "requests>=2.28",
+        "tqdm>=4.64.0",
+        "filelock>=3.9",
+        "urllib3>=1.26",
+        "cryptography>=41",
+        "pytest>=7.0; extra == \"dev\"",
+        "pytest-mock; extra == \"dev\"",
+        "responses>=0.20; extra == \"dev\"",
+        "ruff; extra == \"dev\"",
+        "mypy; extra == \"dev\"",
+        "kernels>=0.17; extra == \"kernels\""
+      ],
+      "extras": [
+        "dev",
+        "kernels"
+      ],
+      "name": "modelscope-hub",
+      "python": ">=3.10",
+      "version": "0.7.2"
+    },
+    "d88b8b1f2b73a5792fa31fd72b84dad3020c63a966e6b1e0cb52972be8803bdf": {
+      "dependencies": [
+        "cffi~=1.17; (platform_python_implementation != \"PyPy\" and python_version < \"3.14\") and extra == \"cffi\"",
+        "cffi>=2.0.0b; (platform_python_implementation != \"PyPy\" and python_version >= \"3.14\") and extra == \"cffi\""
+      ],
+      "extras": [
+        "cffi"
+      ],
+      "name": "zstandard",
+      "python": ">=3.9",
+      "version": "0.25.0"
+    },
+    "e17c0576d5a2d426785be641a12d88ff506bdc2a09416eda52d8727ba56b2e1d": {
+      "dependencies": [],
+      "extras": [],
+      "name": "multidict",
+      "python": ">=3.11",
+      "version": "7.2.1"
+    },
+    "e3f14bab9c26b799565e7f7c9dba5b03d4bb8ba4e9e0752d6b691f3cea26e696": {
+      "dependencies": [
+        "pycparser; implementation_name != \"PyPy\""
+      ],
+      "extras": [],
+      "name": "cffi",
+      "python": ">=3.10",
+      "version": "2.1.1"
+    },
+    "e432334b1763b282e50e9b00299ef64beae2a7213634d3af3eaef0c94121ae7e": {
+      "dependencies": [],
+      "extras": [],
+      "name": "krb5",
+      "python": ">=3.9",
+      "version": "0.10.0"
+    },
+    "e5097277695b839c7d2051ff52a127bb9c5d9d5d1454438c7275599fab83b7a7": {
+      "dependencies": [
+        "cffi>=2.0.0 ; platform_python_implementation != 'PyPy'",
+        "typing-extensions>=4.13.2 ; python_full_version < '3.11'",
+        "bcrypt>=3.1.5 ; extra == 'ssh'"
+      ],
+      "extras": [
+        "ssh"
+      ],
+      "name": "cryptography",
+      "python": ">=3.9, !=3.9.0, !=3.9.1",
+      "version": "50.0.2"
+    },
+    "e565d1a00fa6d65decd13d12a35a8cd9014d19d893338e2d478f95767348daa3": {
+      "dependencies": [],
+      "extras": [],
+      "name": "decorator",
+      "python": ">=3.8",
+      "version": "5.3.2"
+    },
+    "e85e81c317f2b77bb0035a09de7a28e3eed14bfa504b109842c0e56d78ab5114": {
+      "dependencies": [
+        "cffi>=2.0.0 ; platform_python_implementation != 'PyPy'",
+        "typing-extensions>=4.13.2 ; python_full_version < '3.11'",
+        "bcrypt>=3.1.5 ; extra == 'ssh'"
+      ],
+      "extras": [
+        "ssh"
+      ],
+      "name": "cryptography",
+      "python": ">=3.9, !=3.9.0, !=3.9.1",
+      "version": "50.0.2"
+    },
+    "ebe73e55f02f7bc4e5f7b7430a1a385aa889dc641239573a70f493488bf7820f": {
+      "dependencies": [
+        "gssapi"
+      ],
+      "extras": [],
+      "name": "krbcontext",
+      "python": "",
+      "version": "0.10"
+    },
+    "ec0d396169a699c54940e7610f8d5c77440b12b0859dbcf4e113fcd03e19a497": {
+      "dependencies": [],
+      "extras": [],
+      "name": "multidict",
+      "python": ">=3.11",
+      "version": "7.2.1"
+    },
+    "ed03a2f8dcf7cb3c1abcfa73366d37532b1eaa49abd526af23d6f9431e0da577": {
+      "dependencies": [
+        "google-crc32c<2.0.0,>=1.0.0",
+        "requests<3.0.0,>=2.18.0; extra == \"requests\"",
+        "aiohttp<4.0.0,>=3.6.2; extra == \"aiohttp\"",
+        "google-auth<3.0.0,>=2.14.1; extra == \"aiohttp\""
+      ],
+      "extras": [
+        "requests",
+        "aiohttp"
+      ],
+      "name": "google-resumable-media",
+      "python": ">= 3.10",
+      "version": "2.11.0"
+    },
+    "f2ac9d9129b0cef2fdf5859ac82adab26cc17475ea99701bf8934afa4db157d8": {
+      "dependencies": [],
+      "extras": [],
+      "name": "attrs",
+      "python": ">=3.9",
+      "version": "26.1.0"
+    },
+    "f739c59ecd510f3286997b5c6c789ad2e66877b1b391140e8ac9aaaf179d5d70": {
+      "dependencies": [],
+      "extras": [],
+      "name": "filelock",
+      "python": ">=3.11",
+      "version": "4.3.1"
+    },
+    "f7cfec7304886cab35bbcec6539eaefd8a84af1b1e4bb97e387fe947116009aa": {
+      "dependencies": [],
+      "extras": [],
+      "name": "rpds-py",
+      "python": ">=3.11",
+      "version": "2026.9.1"
+    },
+    "fa55ac78125affffd0093a5494254b852d1d9d4d54d1c77cbc63c0f6ea7b0b5a": {
+      "dependencies": [],
+      "extras": [],
+      "name": "protobuf",
+      "python": ">=3.10",
+      "version": "7.36.2"
+    },
+    "fc71b86c5725b658b4ed7b3c9675c1487c8a09398be78357d3ae3c9bae2c9a97": {
+      "dependencies": [
+        "exceptiongroup>=1.0.2; python_version < \"3.11\"",
+        "idna>=2.8",
+        "typing_extensions>=4.16.0; python_version < \"3.15\"",
+        "trio>=0.32.0; extra == \"trio\""
+      ],
+      "extras": [
+        "trio"
+      ],
+      "name": "anyio",
+      "python": ">=3.10",
+      "version": "4.16.0"
+    },
+    "fe0d761bfd8eff7aa4c52ea4d7dff2682ddf9fac140861b3a74919e2c3fea854": {
+      "dependencies": [],
+      "extras": [],
+      "name": "PyYAML",
+      "python": ">=3.10",
+      "version": "6.0.4"
+    }
+  },
+  "projects": {
+    "aiohappyeyeballs": {
+      "files": [
+        {
+          "filename": "aiohappyeyeballs-2.7.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "6c06961fde24f3f847939e288b8e6398973752c358a58cdc067115f8fe87a35d"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/aiohappyeyeballs-2.7.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "aiohappyeyeballs"
+    },
+    "aiohttp": {
+      "files": [
+        {
+          "filename": "aiohttp-3.14.5-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "4ab516f59c99f77b64159925a070e08952b919aef99d8ead02755639f2a6de7b"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/aiohttp-3.14.5-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "aiohttp-3.14.5-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "95553d712c656ca0764d77fe09cd4a19da99dcc9f3c4209e0fc3093c8a7a7075"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/aiohttp-3.14.5-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "aiohttp-3.14.5-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "acdbb632b7d57d1882e12fe2a0ddc9bc021a2dee01e3c1163a75e495c175298c"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/aiohttp-3.14.5-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "aiohttp-3.14.5-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "29a202546033449413394eec897b7c5d78c3d2a1f8f04eefe7ef0a612541b2db"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/aiohttp-3.14.5-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "aiohttp"
+    },
+    "aiosignal": {
+      "files": [
+        {
+          "filename": "aiosignal-1.4.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "b26e9244ccbbf6c905df882014bf4f5c8b6922f697b1761e86450c1346592c07"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/aiosignal-1.4.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "aiosignal"
+    },
+    "anyio": {
+      "files": [
+        {
+          "filename": "anyio-4.16.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "fc71b86c5725b658b4ed7b3c9675c1487c8a09398be78357d3ae3c9bae2c9a97"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/anyio-4.16.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "anyio"
+    },
+    "attrs": {
+      "files": [
+        {
+          "filename": "attrs-26.1.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "f2ac9d9129b0cef2fdf5859ac82adab26cc17475ea99701bf8934afa4db157d8"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/attrs-26.1.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "attrs"
+    },
+    "azure-core": {
+      "files": [
+        {
+          "filename": "azure_core-1.41.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "43e760578d3c48bdc3d15ac399e5d1cb390c50be48a0ceaacac074c93a21db1d"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/azure_core-1.41.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "azure-core"
+    },
+    "azure-identity": {
+      "files": [
+        {
+          "filename": "azure_identity-1.27.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "b54f3e15c47797c74d4fb2fc89b5c67bd2ab5b174413b0142b28ec254934ca78"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/azure_identity-1.27.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "azure-identity"
+    },
+    "azure-storage-blob": {
+      "files": [
+        {
+          "filename": "azure_storage_blob-12.31.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "31c1a10b19b8fc47167e242c9031b7ccdcbd22ffba01303da836b9955fed170b"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/azure_storage_blob-12.31.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "azure-storage-blob"
+    },
+    "azure-storage-file-share": {
+      "files": [
+        {
+          "filename": "azure_storage_file_share-12.27.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "15a759e31ea4852e16a8f7e6ad9fa4fe27113827af91a1ef11bfffadc571a6ef"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/azure_storage_file_share-12.27.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "azure-storage-file-share"
+    },
+    "boto3": {
+      "files": [
+        {
+          "filename": "boto3-1.44.12-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "c60033e738e59694d04a59decb4b1e012180e3fcff9b93cd144db85bb8e3ac14"
+          },
+          "requires-python": ">= 3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/boto3-1.44.12-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "boto3"
+    },
+    "botocore": {
+      "files": [
+        {
+          "filename": "botocore-1.44.12-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "b1660d8b2109b0f344a5c067d040d67419005bdf6126a5a720aa28731bec272d"
+          },
+          "requires-python": ">= 3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/botocore-1.44.12-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "botocore"
+    },
+    "certifi": {
+      "files": [
+        {
+          "filename": "certifi-2026.11.20-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "d5fce327220d9254c16d7d87f51c62f5a4e4a89bc99a199b087837179ca907f8"
+          },
+          "requires-python": ">=3.7",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/certifi-2026.11.20-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "certifi"
+    },
+    "cffi": {
+      "files": [
+        {
+          "filename": "cffi-2.1.1-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "ae0ee3bab20eda5bac76b79b440dbdced94f012a7d451e36c014d1e21a1845f8"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/cffi-2.1.1-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "cffi-2.1.1-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "e3f14bab9c26b799565e7f7c9dba5b03d4bb8ba4e9e0752d6b691f3cea26e696"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/cffi-2.1.1-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "cffi-2.1.1-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "01cb95e51c71957cc17c2b71a6bea76a8a9fd5c4e444e6f69e69aacd100910f6"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/cffi-2.1.1-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "cffi-2.1.1-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "7123bebb7e015332260e23440f5dbf77da6a21fd386855ef304c368047209e8b"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/cffi-2.1.1-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "cffi"
+    },
+    "charset-normalizer": {
+      "files": [
+        {
+          "filename": "charset_normalizer-3.5.3-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "a4eea72fbab349658f7dcd0433dc7ce358e0649224d5fb753eaf0f1afe3828ca"
+          },
+          "requires-python": ">=3.7",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/charset_normalizer-3.5.3-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "charset-normalizer"
+    },
+    "click": {
+      "files": [
+        {
+          "filename": "click-8.5.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "78e321eca9b64e3feab6295a7844d76c7b69f10a4049163c8013b1524e7322e2"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/click-8.5.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "click"
+    },
+    "cryptography": {
+      "files": [
+        {
+          "filename": "cryptography-50.0.2-1-cp312-abi3-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "1d7ac7d8ebbff2ca406c6089e1f0d62933ed0ac283c05bc4a86b75a90356489a"
+          },
+          "requires-python": ">=3.9, !=3.9.0, !=3.9.1",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/cryptography-50.0.2-1-cp312-abi3-linux_aarch64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "cryptography-50.0.2-1-cp312-abi3-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "e85e81c317f2b77bb0035a09de7a28e3eed14bfa504b109842c0e56d78ab5114"
+          },
+          "requires-python": ">=3.9, !=3.9.0, !=3.9.1",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/cryptography-50.0.2-1-cp312-abi3-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "cryptography-50.0.2-1-cp312-abi3-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "e5097277695b839c7d2051ff52a127bb9c5d9d5d1454438c7275599fab83b7a7"
+          },
+          "requires-python": ">=3.9, !=3.9.0, !=3.9.1",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/cryptography-50.0.2-1-cp312-abi3-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "cryptography-50.0.2-1-cp312-abi3-linux_s390x.whl",
+          "hashes": {
+            "sha256": "4e3b6d1649c641286df719f09f49960d0be499dfd502c916e156144fc2e5c522"
+          },
+          "requires-python": ">=3.9, !=3.9.0, !=3.9.1",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/cryptography-50.0.2-1-cp312-abi3-linux_s390x.whl",
+          "yanked": false
+        }
+      ],
+      "name": "cryptography"
+    },
+    "decorator": {
+      "files": [
+        {
+          "filename": "decorator-5.3.2-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "e565d1a00fa6d65decd13d12a35a8cd9014d19d893338e2d478f95767348daa3"
+          },
+          "requires-python": ">=3.8",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/decorator-5.3.2-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "decorator"
+    },
+    "docopt": {
+      "files": [
+        {
+          "filename": "docopt-0.6.2-1-py2.py3-none-any.whl",
+          "hashes": {
+            "sha256": "223ae6b7c3768b4ad5693de2918cca9371c6bea32ded0a780204210d8c316ed4"
+          },
+          "requires-python": null,
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/docopt-0.6.2-1-py2.py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "docopt"
+    },
+    "dulwich": {
+      "files": [
+        {
+          "filename": "dulwich-1.2.22-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "02a9000ed8edba4986c4925239c1e36495c0615083c10cdf0edae331904714a8"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/dulwich-1.2.22-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "dulwich-1.2.22-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "41585cedc64854d07aa08956d8a2a5ee33a123e6c0379f927a560fb50bd30145"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/dulwich-1.2.22-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "dulwich-1.2.22-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "263d32c501e7a52d2dc62b50412f5927df91ea98603823f432fc291ac41b47cc"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/dulwich-1.2.22-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "dulwich-1.2.22-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "9b4b51a624db02a2e8679edc567e9e3923e52937e7446af6b69e4dc868d96399"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/dulwich-1.2.22-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "dulwich"
+    },
+    "filelock": {
+      "files": [
+        {
+          "filename": "filelock-4.3.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "f739c59ecd510f3286997b5c6c789ad2e66877b1b391140e8ac9aaaf179d5d70"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/filelock-4.3.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "filelock"
+    },
+    "frozenlist": {
+      "files": [
+        {
+          "filename": "frozenlist-1.8.0-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "3b732efa0871a39f0dc8591f59fee9467a3d6676933a024efd979a5d00bb2fab"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/frozenlist-1.8.0-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "frozenlist-1.8.0-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "712214e38d96867f2da5ceac6a1c6cb5652e01e4f398f63c1bffdfe7262c4edb"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/frozenlist-1.8.0-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "frozenlist-1.8.0-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "0587167d1466b423985fa29ab853c521248684cb316bf7f95ea4a30d541638aa"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/frozenlist-1.8.0-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "frozenlist-1.8.0-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "c324ccd09f5a78025c7d4b3af24bb906bb911c9d8d84d06f443932018676c365"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/frozenlist-1.8.0-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        }
+      ],
+      "name": "frozenlist"
+    },
+    "fsspec": {
+      "files": [
+        {
+          "filename": "fsspec-2026.9.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "a99129ba2d61ae9036fd1b4343f279e15a8799f1b7245fd959d037bd4754671f"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/fsspec-2026.9.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "fsspec"
+    },
+    "google-api-core": {
+      "files": [
+        {
+          "filename": "google_api_core-2.44.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "afced7e8ea9696489b78396a36ed2da053ae03f4113476802cf6b45e8f6ae58e"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/google_api_core-2.44.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "google-api-core"
+    },
+    "google-auth": {
+      "files": [
+        {
+          "filename": "google_auth-2.63.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "73c245f8a3e913ecc9f9a698213b59d9714754a825990bd8474f6fa3463e1a04"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/google_auth-2.63.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "google-auth"
+    },
+    "google-cloud-core": {
+      "files": [
+        {
+          "filename": "google_cloud_core-2.8.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "47d5994749fc90788c14ea3eb7563500445cbae61fba122cbf8192c9734c3233"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/google_cloud_core-2.8.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "google-cloud-core"
+    },
+    "google-cloud-storage": {
+      "files": [
+        {
+          "filename": "google_cloud_storage-2.19.0-1-py2.py3-none-any.whl",
+          "hashes": {
+            "sha256": "af3d2b020bf01b00e4364e33a10f890cc4093e08de3477ee5d6926867f2290a5"
+          },
+          "requires-python": ">=3.7",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/google_cloud_storage-2.19.0-1-py2.py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "google-cloud-storage"
+    },
+    "google-crc32c": {
+      "files": [
+        {
+          "filename": "google_crc32c-1.9.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "3e4547329e9a45b760d6d9c5664aea5800bd5c4fbf59270b8b01ae4eedb4170d"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/google_crc32c-1.9.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "google-crc32c"
+    },
+    "google-resumable-media": {
+      "files": [
+        {
+          "filename": "google_resumable_media-2.11.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "ed03a2f8dcf7cb3c1abcfa73366d37532b1eaa49abd526af23d6f9431e0da577"
+          },
+          "requires-python": ">= 3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/google_resumable_media-2.11.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "google-resumable-media"
+    },
+    "googleapis-common-protos": {
+      "files": [
+        {
+          "filename": "googleapis_common_protos-1.76.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "6486c1374148ca704e166f4e25044c2d6af4bcf50914f361bbe154db613d8615"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/googleapis_common_protos-1.76.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "googleapis-common-protos"
+    },
+    "gssapi": {
+      "files": [
+        {
+          "filename": "gssapi-1.12.0-1-cp311-abi3-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "63cb4e5ec8e1fbb7ed78045a228bb594130bcc2c6d77a4ae8bb8d86bd6640181"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/gssapi-1.12.0-1-cp311-abi3-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "gssapi-1.12.0-1-cp311-abi3-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "304787d0fe8ed095a8f6a24eb7121b12e40bd8b49018765661dda325cb9dff83"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/gssapi-1.12.0-1-cp311-abi3-linux_aarch64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "gssapi-1.12.0-1-cp311-abi3-linux_s390x.whl",
+          "hashes": {
+            "sha256": "3e2b3eeddb52d5b577066011ad3dc81be9c3ec9c19d373472d8a093d9db5f63f"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/gssapi-1.12.0-1-cp311-abi3-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "gssapi-1.12.0-1-cp311-abi3-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "b2ccb703ec977babbe6d52a06726f7462315932f572b779aa2b2c6c332c7a1ba"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/gssapi-1.12.0-1-cp311-abi3-linux_ppc64le.whl",
+          "yanked": false
+        }
+      ],
+      "name": "gssapi"
+    },
+    "h11": {
+      "files": [
+        {
+          "filename": "h11-0.16.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "5909426ffeaf28506962b9a6c1bc923f6a00865dc35f6168dabe9a5d65267ed4"
+          },
+          "requires-python": ">=3.8",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/h11-0.16.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "h11"
+    },
+    "hdfs": {
+      "files": [
+        {
+          "filename": "hdfs-2.7.3-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "314e70bf95da987ebf2c6850846473fa39c64f08def05e34eab2c07c543b66e3"
+          },
+          "requires-python": null,
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/hdfs-2.7.3-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "hdfs"
+    },
+    "hf-xet": {
+      "files": [
+        {
+          "filename": "hf_xet-1.8.0-1-cp38-abi3-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "31572a00ede4d404fc41d2b348a4aa664e011771bbd9decf7acbae8619714a09"
+          },
+          "requires-python": ">=3.8",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/hf_xet-1.8.0-1-cp38-abi3-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "hf_xet-1.8.0-1-cp38-abi3-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "715d319fb5da823af5c506268a8a2dbf4d31741a1cf85fc6405b12277e8cbb39"
+          },
+          "requires-python": ">=3.8",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/hf_xet-1.8.0-1-cp38-abi3-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "hf_xet-1.8.0-1-cp38-abi3-linux_s390x.whl",
+          "hashes": {
+            "sha256": "42576b9bbffa117aae969d81c00852b4d574114283ba890464fadb405cf0774d"
+          },
+          "requires-python": ">=3.8",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/hf_xet-1.8.0-1-cp38-abi3-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "hf_xet-1.8.0-1-cp38-abi3-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "a8376455543318d555564f2d58e3dadd456071130678d208ffee3854b625ba28"
+          },
+          "requires-python": ">=3.8",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/hf_xet-1.8.0-1-cp38-abi3-linux_aarch64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "hf-xet"
+    },
+    "httpcore2": {
+      "files": [
+        {
+          "filename": "httpcore2-2.16.2-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "bbe6dc25bc35dbe0ff0dce046fa96efaa3c3a6ced2e2b270ba0cd7223225e0db"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/httpcore2-2.16.2-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "httpcore2"
+    },
+    "httpx2": {
+      "files": [
+        {
+          "filename": "httpx2-2.16.2-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "65e085d4571847e434728d0a0d522a200c09c9f6575a7bd9531d7c498e059fb9"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/httpx2-2.16.2-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "httpx2"
+    },
+    "huggingface-hub": {
+      "files": [
+        {
+          "filename": "huggingface_hub-2.4.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "314c218fe1c44487aed0e5a8425a2e2971ec3d30d1ef6bbb53e2ee033a5cbbb0"
+          },
+          "requires-python": ">=3.10.0",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/huggingface_hub-2.4.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "huggingface-hub"
+    },
+    "idna": {
+      "files": [
+        {
+          "filename": "idna-3.20-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "bb67d9126ac16582e40e6422145eb4cc85d14aa0d378422c78e20ed8dff0ef57"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/idna-3.20-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "idna"
+    },
+    "isodate": {
+      "files": [
+        {
+          "filename": "isodate-0.7.2-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "ae0f301da334afa249cc3f9a3d06b78d983ab649da195fa33e936115f2cd3830"
+          },
+          "requires-python": ">=3.7",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/isodate-0.7.2-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "isodate"
+    },
+    "jmespath": {
+      "files": [
+        {
+          "filename": "jmespath-1.1.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "6586d1eae0ee70b9146554755f80858520de0044db25fe6d5bb7daa487ed6fcb"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/jmespath-1.1.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "jmespath"
+    },
+    "jsonschema": {
+      "files": [
+        {
+          "filename": "jsonschema-4.26.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "75147fff44127f10012be008a9e16e857d3ac7671aa8a80c61e8995cd149e811"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/jsonschema-4.26.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "jsonschema"
+    },
+    "jsonschema-specifications": {
+      "files": [
+        {
+          "filename": "jsonschema_specifications-2025.9.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "b7e8d9e31ac4eb1d0534fc8f53ea4688bee48820dfc9d07b7ad71ef0c274cfae"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/jsonschema_specifications-2025.9.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "jsonschema-specifications"
+    },
+    "jwcrypto": {
+      "files": [
+        {
+          "filename": "jwcrypto-1.6.2-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "9c66c8ad4ffbcc9d4df2047fd8e9a6d9d5dc5212fa874c14d581249d172eba72"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/jwcrypto-1.6.2-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "jwcrypto"
+    },
+    "krb5": {
+      "files": [
+        {
+          "filename": "krb5-0.10.0-1-cp311-abi3-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "0200d67a3be734d2f7042096d116f6226f36845cb25658a7c1f431c7cc777f4e"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/krb5-0.10.0-1-cp311-abi3-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "krb5-0.10.0-1-cp311-abi3-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "89c862ac7e5f10b2d7c7dfdc589a75c33b6a622b188f6dc9a2d0fd203d5854b4"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/krb5-0.10.0-1-cp311-abi3-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "krb5-0.10.0-1-cp311-abi3-linux_s390x.whl",
+          "hashes": {
+            "sha256": "9f367e4953eab1a7104be327acb7dca06ae9b492fdf5faafd7d4ca98c7384541"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/krb5-0.10.0-1-cp311-abi3-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "krb5-0.10.0-1-cp311-abi3-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "e432334b1763b282e50e9b00299ef64beae2a7213634d3af3eaef0c94121ae7e"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/krb5-0.10.0-1-cp311-abi3-linux_aarch64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "krb5"
+    },
+    "krbcontext": {
+      "files": [
+        {
+          "filename": "krbcontext-0.10-1-py2.py3-none-any.whl",
+          "hashes": {
+            "sha256": "ebe73e55f02f7bc4e5f7b7430a1a385aa889dc641239573a70f493488bf7820f"
+          },
+          "requires-python": null,
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/krbcontext-0.10-1-py2.py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "krbcontext"
+    },
+    "modelscope-hub": {
+      "files": [
+        {
+          "filename": "modelscope_hub-0.7.2-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "d643428d261047d61da32ac1216cac2a8729d97e0f412503de37e0c4eea8bf7b"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/modelscope_hub-0.7.2-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "modelscope-hub"
+    },
+    "msal": {
+      "files": [
+        {
+          "filename": "msal-1.39.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "be7ce064ca9fa1d91d9ecbf23dd2148f417b095b2e6266ceafe72dd800b8ea9a"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/msal-1.39.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "msal"
+    },
+    "msal-extensions": {
+      "files": [
+        {
+          "filename": "msal_extensions-1.3.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "2191046d7d724928b955025244fa7e93a7e15738920614bf0da38823d145ee21"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/msal_extensions-1.3.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "msal-extensions"
+    },
+    "multidict": {
+      "files": [
+        {
+          "filename": "multidict-7.2.1-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "ec0d396169a699c54940e7610f8d5c77440b12b0859dbcf4e113fcd03e19a497"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/multidict-7.2.1-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "multidict-7.2.1-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "bf27ac2d83d8d3b7a6ca83133c7a545a46255da3c3d1b90a52c4fd2c5337095c"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/multidict-7.2.1-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "multidict-7.2.1-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "e17c0576d5a2d426785be641a12d88ff506bdc2a09416eda52d8727ba56b2e1d"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/multidict-7.2.1-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "multidict-7.2.1-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "cf5a1195140c613e560391a0fffdd4e6d8985b15ea5708402065a50ec473f3fa"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/multidict-7.2.1-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        }
+      ],
+      "name": "multidict"
+    },
+    "opentelemetry-api": {
+      "files": [
+        {
+          "filename": "opentelemetry_api-1.45.2-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "1c2c5b7c518aa7582459a623dfe4523b66a05add1fdef2f18fb8cc6fd3026766"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/opentelemetry_api-1.45.2-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "opentelemetry-api"
+    },
+    "oras": {
+      "files": [
+        {
+          "filename": "oras-0.2.44-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "72105b78b0d7248940a7501b199ed4befc2aa59112225d77d0e8ca11bfe5c59d"
+          },
+          "requires-python": null,
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/oras-0.2.44-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "oras"
+    },
+    "packaging": {
+      "files": [
+        {
+          "filename": "packaging-26.4-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "a535b3411906ee269d941b6e43a3e167d3dd6746929802fb287f9d1f5acccb09"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/packaging-26.4-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "packaging"
+    },
+    "propcache": {
+      "files": [
+        {
+          "filename": "propcache-0.5.4-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "5221ad0242906a2af1cbe1390712d0787e49baebad464c58777076a5f020398f"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/propcache-0.5.4-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "propcache-0.5.4-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "c802c9ec4cac51ab35506c5aec5c9118faf4fccb89bdbfe5cfc2dcdc5cb72a5e"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/propcache-0.5.4-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "propcache-0.5.4-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "af063bfdf5d59db346915782f4755557999e127d8d77dd30c1ff2a230e6f5da8"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/propcache-0.5.4-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "propcache-0.5.4-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "c9d102a19412c2e9fa97f0cc4f303978ed0246244735dacebffbb57ff507a79e"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/propcache-0.5.4-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "propcache"
+    },
+    "proto-plus": {
+      "files": [
+        {
+          "filename": "proto_plus-1.29.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "1800e80a3b8701f07ff38a727c45877686d32e580c5c7ca153ceef1df1a60236"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/proto_plus-1.29.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "proto-plus"
+    },
+    "protobuf": {
+      "files": [
+        {
+          "filename": "protobuf-7.36.2-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "4ed66504e59ee1f2391d40babeb7a162c281ed6f1bb8759e9439051f80fec268"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/protobuf-7.36.2-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "protobuf-7.36.2-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "3fee511340c9a579857117a5a374e44ab03ed794b0c6e48849d33238b86c4624"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/protobuf-7.36.2-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "protobuf-7.36.2-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "b9bd00e502ad24d8e8be000584b07e30e5bd8eb56d249fd3e910a1f32db5a42f"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/protobuf-7.36.2-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "protobuf-7.36.2-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "fa55ac78125affffd0093a5494254b852d1d9d4d54d1c77cbc63c0f6ea7b0b5a"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/protobuf-7.36.2-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "protobuf"
+    },
+    "pyasn1": {
+      "files": [
+        {
+          "filename": "pyasn1-0.6.5-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "6735be94c6591189cbead6ddc345236ef88f212e062941f4394382b56370058b"
+          },
+          "requires-python": ">=3.8",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/pyasn1-0.6.5-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "pyasn1"
+    },
+    "pyasn1-modules": {
+      "files": [
+        {
+          "filename": "pyasn1_modules-0.4.2-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "2797cbeecc67dcad8618013f9685a8705c863cddc553c3271703bcef736eb67f"
+          },
+          "requires-python": ">=3.8",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/pyasn1_modules-0.4.2-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "pyasn1-modules"
+    },
+    "pycparser": {
+      "files": [
+        {
+          "filename": "pycparser-3.12-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "4d9e76c9a9bb4ff0cc899113045b8c35810f70dee6cc979abbe6edfa73bca1a8"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/pycparser-3.12-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "pycparser"
+    },
+    "pyjwt": {
+      "files": [
+        {
+          "filename": "pyjwt-2.14.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "a9fefab8785ec448f89a4d8e998fc2e8c897ef451cb79d333396f7dc79d54abd"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/pyjwt-2.14.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "pyjwt"
+    },
+    "pyspnego": {
+      "files": [
+        {
+          "filename": "pyspnego-0.12.4-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "0d6353f9b2a4718995fc9252e2d73327bbad037998a643f7c9aac4c8ee19c7d7"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/pyspnego-0.12.4-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "pyspnego"
+    },
+    "python-dateutil": {
+      "files": [
+        {
+          "filename": "python_dateutil-2.9.0.post0-1-py2.py3-none-any.whl",
+          "hashes": {
+            "sha256": "21ac874bb106a90ff80ef341dd135141d989618b441d0e51a82f32fb075b6b4c"
+          },
+          "requires-python": "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/python_dateutil-2.9.0.post0-1-py2.py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "python-dateutil"
+    },
+    "pyyaml": {
+      "files": [
+        {
+          "filename": "pyyaml-6.0.4-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "a81386d68fa1c48b0e93f28558477bc1ff466822033b0658524d59a5d5a507a1"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/pyyaml-6.0.4-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "pyyaml-6.0.4-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "53e25fcb67bc0e05c7db6e98f95b4dc72907982b6f35314da5952f6b33cf7895"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/pyyaml-6.0.4-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "pyyaml-6.0.4-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "1f43160f950096ddbf797545277a57c89a3ed4e69912cc7a80763077a20e6b84"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/pyyaml-6.0.4-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "pyyaml-6.0.4-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "fe0d761bfd8eff7aa4c52ea4d7dff2682ddf9fac140861b3a74919e2c3fea854"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/pyyaml-6.0.4-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "pyyaml"
+    },
+    "referencing": {
+      "files": [
+        {
+          "filename": "referencing-0.37.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "4685ef55bf2b588041511c2da78baf592391aabbc86a4b58d60f9891b2c7a113"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/referencing-0.37.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "referencing"
+    },
+    "requests": {
+      "files": [
+        {
+          "filename": "requests-2.34.2-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "9cda5eb390499b4264a44d85e3287e9e0632c7c1d7edfb8cd26b0d0379de4ba2"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/requests-2.34.2-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "requests"
+    },
+    "requests-kerberos": {
+      "files": [
+        {
+          "filename": "requests_kerberos-0.15.0-1-py2.py3-none-any.whl",
+          "hashes": {
+            "sha256": "07082dfdd61cb1b39d87286a3e0c0ededed514e9e0fcdcf8fd5a8dd54fed3837"
+          },
+          "requires-python": ">=3.6",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/requests_kerberos-0.15.0-1-py2.py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "requests-kerberos"
+    },
+    "rpds-py": {
+      "files": [
+        {
+          "filename": "rpds_py-2026.9.1-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "a5a7ba76c6c0b6e2cb5090fcfe5e6a01dff0c275a53386f474563457867bdf1f"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/rpds_py-2026.9.1-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "rpds_py-2026.9.1-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "5b831dd8841a3fbe043267d3e39e36f000383a8a3389361c5b7fc998bd00e231"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/rpds_py-2026.9.1-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "rpds_py-2026.9.1-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "f7cfec7304886cab35bbcec6539eaefd8a84af1b1e4bb97e387fe947116009aa"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/rpds_py-2026.9.1-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "rpds_py-2026.9.1-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "5bab0bbd4cc2fdb9a698d5295aad48dc988e1607b5fbbf3e9090208d3a995044"
+          },
+          "requires-python": ">=3.11",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/rpds_py-2026.9.1-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        }
+      ],
+      "name": "rpds-py"
+    },
+    "s3transfer": {
+      "files": [
+        {
+          "filename": "s3transfer-0.19.3-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "a41f253d73b84f62c47f60a893402de2dcb5208ef5a58e008b286d24ea8a23f8"
+          },
+          "requires-python": ">= 3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/s3transfer-0.19.3-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "s3transfer"
+    },
+    "setuptools": {
+      "files": [
+        {
+          "filename": "setuptools-84.2.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "36ef5cc277e2e4d09f5bc43a619ac2bd1511439a4983fab408ea16a179b073d9"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/setuptools-84.2.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "setuptools"
+    },
+    "six": {
+      "files": [
+        {
+          "filename": "six-1.17.0-1-py2.py3-none-any.whl",
+          "hashes": {
+            "sha256": "d0fea194c3813bd785de9ec350864656a5566f5be278f314794963f831649051"
+          },
+          "requires-python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/six-1.17.0-1-py2.py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "six"
+    },
+    "tqdm": {
+      "files": [
+        {
+          "filename": "tqdm-4.70.1-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "3a5758ef148f07ea4a5f62214371fd035c44d0ddf4e2403555003aaeb2499370"
+          },
+          "requires-python": ">=3.8",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/tqdm-4.70.1-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "tqdm"
+    },
+    "truststore": {
+      "files": [
+        {
+          "filename": "truststore-0.10.5-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "9445a25aba9a475d42caa76f196e18f30433b8f0d01a372ae6f74ed54b6d113c"
+          },
+          "requires-python": ">= 3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/truststore-0.10.5-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "truststore"
+    },
+    "typing-extensions": {
+      "files": [
+        {
+          "filename": "typing_extensions-4.16.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "cb0d89f2664e5ae94b951d7e2e51d22607d5c78d2867763243f13e2b7c5f3a54"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/typing_extensions-4.16.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "typing-extensions"
+    },
+    "urllib3": {
+      "files": [
+        {
+          "filename": "urllib3-2.8.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "82ee533e8a49f8239e310d9926b4330470208f844e7a0fa6e1da2001185cc1b7"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/urllib3-2.8.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "urllib3"
+    },
+    "wheel": {
+      "files": [
+        {
+          "filename": "wheel-0.48.0-1-py3-none-any.whl",
+          "hashes": {
+            "sha256": "c6d4bd2d0224ddba5b3b3d773566bffe64b9be5cf956be3e5223757ffa6e16f1"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/wheel-0.48.0-1-py3-none-any.whl",
+          "yanked": false
+        }
+      ],
+      "name": "wheel"
+    },
+    "yarl": {
+      "files": [
+        {
+          "filename": "yarl-1.25.1-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "21b8b5af63bb30900eb537d3f8503feb761bbb8216af40e4bd377e949b185b7c"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/yarl-1.25.1-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "yarl-1.25.1-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "7ed7a23a71123c566393068331379494d1a90d84ce3702b8ca78c8a679b2acd2"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/yarl-1.25.1-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "yarl-1.25.1-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "069576fa26443978d5d7744f48a5ae0a192945f00f75cc8941a631d98f7de0c3"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/yarl-1.25.1-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "yarl-1.25.1-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "4bab4682e60b3f10095bcf98d0545c0e1156480db48cc84f8a0f77774678f5c8"
+          },
+          "requires-python": ">=3.10",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/yarl-1.25.1-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "yarl"
+    },
+    "zstandard": {
+      "files": [
+        {
+          "filename": "zstandard-0.25.0-1-cp312-cp312-linux_ppc64le.whl",
+          "hashes": {
+            "sha256": "93ecfcca909d0e47d47a1fb4937665faadc11ba0ff1dbd66839252a2e0f1afab"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/zstandard-0.25.0-1-cp312-cp312-linux_ppc64le.whl",
+          "yanked": false
+        },
+        {
+          "filename": "zstandard-0.25.0-1-cp312-cp312-linux_s390x.whl",
+          "hashes": {
+            "sha256": "d88b8b1f2b73a5792fa31fd72b84dad3020c63a966e6b1e0cb52972be8803bdf"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/zstandard-0.25.0-1-cp312-cp312-linux_s390x.whl",
+          "yanked": false
+        },
+        {
+          "filename": "zstandard-0.25.0-1-cp312-cp312-linux_x86_64.whl",
+          "hashes": {
+            "sha256": "92d3b37a325a245a3fc786a1a11032953b3dfeca4913c77e6648a6299d295718"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/zstandard-0.25.0-1-cp312-cp312-linux_x86_64.whl",
+          "yanked": false
+        },
+        {
+          "filename": "zstandard-0.25.0-1-cp312-cp312-linux_aarch64.whl",
+          "hashes": {
+            "sha256": "7a6269e04ae9d86d74e6893f3abc027ce7ec4a25803122e67fb19746921f8db2"
+          },
+          "requires-python": ">=3.9",
+          "url": "https://packages.redhat.com/api/pulp-content/public-rhai/rhoai/3.6/cpu-ubi9/zstandard-0.25.0-1-cp312-cp312-linux_aarch64.whl",
+          "yanked": false
+        }
+      ],
+      "name": "zstandard"
+    }
+  }
+}

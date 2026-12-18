@@ -49,8 +49,13 @@ ENV PATH="${VIRTUAL_ENV}/bin:$PATH"
 
 COPY --from=builder --chown=1001 /opt/app-root/ /opt/app-root/
 
-# uv and uvx are only needed while building the image.
-RUN rm -f /opt/app-root/bin/uv /opt/app-root/bin/uvx
+# uv is a build-time tool only. Remove the binaries and the Python package
+# (site-packages/uv + dist-info) inherited from the AIPCC build base image so
+# the runtime image does not ship it at all; uv 0.13.5 is affected by
+# CVE-2026-149508 (RHAI-152261) and no fixed release is on the index yet.
+RUN rm -f /opt/app-root/bin/uv /opt/app-root/bin/uvx && \
+    rm -rf /opt/app-root/lib/python3.12/site-packages/uv \
+           /opt/app-root/lib/python3.12/site-packages/uv-*.dist-info
 
 USER 1001
 ENV PYTHONPATH=/opt/app-root/autogluonserver

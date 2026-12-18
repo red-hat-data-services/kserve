@@ -1,6 +1,6 @@
 module github.com/kserve/kserve
 
-go 1.26.7
+go 1.27.5
 
 require (
 	cloud.google.com/go/storage v1.56.0

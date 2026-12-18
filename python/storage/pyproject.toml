@@ -36,9 +36,7 @@ dependencies = [
     # only gains native zstd in Python 3.14 and the storage-initializer runs 3.11.
     "zstandard>=0.21.0",
     "cryptography>=48.0.1", # GHSA-537c-gmf6-5ccf, PYSEC-2026-36
-    # CVE-2026-32597 PyJWT accepts unknown `crit` header extensions (RFC 7515 §4.1.11 MUST violation)
-    # Pinning because it is a transitive dependency.
-    "pyjwt>=2.14.0,<2.15.0",
+    "pyjwt>=2.15.0,<2.16.0", # PYSEC-2026-4183
     # CVE-2026-30922 pyasn1 Vulnerable to Denial of Service via Unbounded Recursion
     # CVE-2026-59885 pyasn1 Quadratic complexity in OID processing allows DoS
     # Pinning because it is a transitive dependency.
@@ -48,7 +46,7 @@ dependencies = [
     "azure-core>=1.38.0",
     # GHSA-38jv-5279-wg99, CVE-2026-21441 urllib3 decompression-bomb bypass via HTTP redirects
     # Pinning because it is a transitive dependency.
-    "urllib3>=2.6.3"
+    "urllib3>=2.6.3",
 ]
 name = "kserve-storage"
 version = "0.22.0rc1"

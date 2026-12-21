@@ -1,5 +1,5 @@
 # Build the manager binary
-FROM registry.access.redhat.com/ubi9/go-toolset:1.27@sha256:52315e9945ed5fb419d5f6325303373c4141277634a2791082fe4af52b437293 AS deps
+FROM registry.access.redhat.com/ubi9/go-toolset:1.27@sha256:cfb2dba2b18fd85e41ef3ce024700d41ae63b7c20c4d70f60fd68b34320a56cc AS deps
 # distro: UBI go-toolset does not add GOPATH/bin to PATH
 ENV PATH="$PATH:/opt/app-root/src/go/bin"
 
@@ -24,7 +24,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     CGO_ENABLED=1 GOOS=linux GOFLAGS=-mod=readonly GOEXPERIMENT=strictfipsruntime go build -tags "${GOTAGS},strictfipsruntime" -a -o localmodelnode-agent ./cmd/${CMD}
 
 # Copy the controller-manager into a thin image
-FROM registry.redhat.io/ubi9/ubi-minimal:9.9@sha256:969c614c9128a36df6652a1b2a4e8cd20f3bb8ee0e95b4a2942389d374e82d74
+FROM registry.redhat.io/ubi9/ubi-minimal:9.9@sha256:47b58c9be571650bbf7007cd1a8249889cf72c0bfc2b01e62256284911d9d986
 
 # The pinned UBI base already provides useradd through shadow-utils.
 RUN useradd kserve -m -u 1000 && \

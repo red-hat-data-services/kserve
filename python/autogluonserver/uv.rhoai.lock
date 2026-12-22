@@ -1201,7 +1201,7 @@ requires-dist = [
     { name = "psutil", specifier = ">=5.9.6,<8.0.0" },
     { name = "pyasn1", specifier = ">=0.6.4" },
     { name = "pydantic", specifier = ">=2.5.0,<3.0.0" },
-    { name = "pyjwt", specifier = ">=2.14.0,<2.15.0" },
+    { name = "pyjwt", specifier = ">=2.15.0,<2.16.0" },
     { name = "python-dateutil", specifier = ">=2.8.0,<3.0.0" },
     { name = "python-multipart", specifier = ">=0.0.27" },
     { name = "pyyaml", specifier = ">=6.0.0,<7.0.0" },
@@ -1282,7 +1282,7 @@ requires-dist = [
     { name = "modelscope-hub", specifier = ">=0.1.4" },
     { name = "oras", specifier = ">=0.2.42,<1.0.0" },
     { name = "pyasn1", specifier = ">=0.6.4" },
-    { name = "pyjwt", specifier = ">=2.14.0,<2.15.0" },
+    { name = "pyjwt", specifier = ">=2.15.0,<2.16.0" },
     { name = "requests", specifier = ">=2.32.2,<3.0.0" },
     { name = "urllib3", specifier = ">=2.6.3" },
     { name = "zstandard", specifier = ">=0.21.0" },
@@ -2048,10 +2048,10 @@ wheels = [
 
 [[package]]
 name = "pyjwt"
-version = "2.14.0"
+version = "2.15.1"
 source = { registry = "https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8-test/simple" }
 wheels = [
-    { url = "https://packages.redhat.com/api/pulp-content/public-rhai/cpu-torch2.13-el9.8-test/pyjwt-2.14.0-1-py3-none-any.whl", hash = "sha256:a9fefab8785ec448f89a4d8e998fc2e8c897ef451cb79d333396f7dc79d54abd", size = 34514, upload-time = "2026-09-24T18:14:43.864Z" },
+    { url = "https://packages.redhat.com/api/pulp-content/public-rhai/cpu-torch2.13-el9.8-test/pyjwt-2.15.1-1-py3-none-any.whl", hash = "sha256:93c255639f9db189d03b4ebdbddd34e912a77961801bae3ae5424028f4154894", size = 35480, upload-time = "2026-10-02T01:32:35.675Z" },
 ]
 
 [package.optional-dependencies]
@@ -2573,8 +2573,10 @@ wheels = [
     { url = "https://packages.redhat.com/api/pulp-content/public-rhai/cpu-torch2.13-el9.8-test/torch-2.13.0-2-cp312-cp312-linux_s390x.whl", hash = "sha256:cfc35cf3b57b501b890a838bcdc7b7324195e047e92488f1faf9a8c8cbd402a7", size = 133147328, upload-time = "2026-09-26T20:42:00.798Z" },
     { url = "https://packages.redhat.com/api/pulp-content/public-rhai/cpu-torch2.13-el9.8-test/torch-2.13.0-2-cp312-cp312-linux_x86_64.whl", hash = "sha256:142fde61ca627e27cd208e446b9291cfbcc2ff19046ffc592f932f7f52b6a2d8", size = 159360572, upload-time = "2026-12-04T12:27:25.997Z" },
     { url = "https://packages.redhat.com/api/pulp-content/public-rhai/cpu-torch2.13-el9.8-test/torch-2.13.0-3-cp312-cp312-linux_aarch64.whl", hash = "sha256:a7eb5e5bafabb228b2eae3bfa9eff784736455dd88ef098d32c2b1a9ec57753f", size = 130997485, upload-time = "2026-12-04T12:45:17.597Z" },
+    { url = "https://packages.redhat.com/api/pulp-content/public-rhai/cpu-torch2.13-el9.8-test/torch-2.13.0-3-cp312-cp312-linux_ppc64le.whl", hash = "sha256:1162413f38327d59125eb6647db3e9668dac1fa093be73e749164e5cdf697a1d", size = 130760761, upload-time = "2026-12-16T14:39:09.804Z" },
     { url = "https://packages.redhat.com/api/pulp-content/public-rhai/cpu-torch2.13-el9.8-test/torch-2.13.0-3-cp312-cp312-linux_s390x.whl", hash = "sha256:71282ac1697262d0ae57dbc9b3877d1dfe783414fe38a6b19a8e334927fa9692", size = 182141808, upload-time = "2026-09-29T20:54:41.641Z" },
     { url = "https://packages.redhat.com/api/pulp-content/public-rhai/cpu-torch2.13-el9.8-test/torch-2.13.0-4-cp312-cp312-linux_s390x.whl", hash = "sha256:cbf44ac2b35a23a91a3e1355b38d73c7e7dd5a0b929869acfb200770ed381ccb", size = 164710951, upload-time = "2026-12-04T13:11:21.123Z" },
+    { url = "https://packages.redhat.com/api/pulp-content/public-rhai/cpu-torch2.13-el9.8-test/torch-2.13.0-5-cp312-cp312-linux_s390x.whl", hash = "sha256:fa5ee343cc3027219662ee99bdf8a6a1c7ce209fa32469bd6123e75262d47847", size = 164672351, upload-time = "2026-12-16T15:06:42.412Z" },
 ]
 
 [[package]]

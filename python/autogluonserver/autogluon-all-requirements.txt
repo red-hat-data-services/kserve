@@ -842,8 +842,8 @@ pydantic-core==2.46.5 \
 pygments==2.21.0 \
     --hash=sha256:6c00fcce5ee73d4c60c6741b93e15f99bc21a3e9c38d278215a3d874feeec550
     # via rich
-pyjwt==2.14.0 \
-    --hash=sha256:a9fefab8785ec448f89a4d8e998fc2e8c897ef451cb79d333396f7dc79d54abd
+pyjwt==2.15.1 \
+    --hash=sha256:93c255639f9db189d03b4ebdbddd34e912a77961801bae3ae5424028f4154894
     # via
     #   kserve
     #   kserve-storage
@@ -1089,6 +1089,7 @@ toolz==0.12.1 \
     # via gluonts
 torch==2.13.0 \
     --hash=sha256:0a800a88ba09ddd2e842e07ad02820ebf30e84354e3b155f4a1d40a5781d01c9 \
+    --hash=sha256:1162413f38327d59125eb6647db3e9668dac1fa093be73e749164e5cdf697a1d \
     --hash=sha256:142fde61ca627e27cd208e446b9291cfbcc2ff19046ffc592f932f7f52b6a2d8 \
     --hash=sha256:2a04ad8ab85fbeeac8463915f8e070949a9f98bd7630601af8b6955ee1fe0f4d \
     --hash=sha256:4903c3a021790942a218c0ececb7444dbfbd9bb80671eebda9cf1661af6f23f6 \
@@ -1097,7 +1098,8 @@ torch==2.13.0 \
     --hash=sha256:97ce14be01501f66257b84875af54124a510869d742163c2cb66e7fdc3bd2bd5 \
     --hash=sha256:a7eb5e5bafabb228b2eae3bfa9eff784736455dd88ef098d32c2b1a9ec57753f \
     --hash=sha256:cbf44ac2b35a23a91a3e1355b38d73c7e7dd5a0b929869acfb200770ed381ccb \
-    --hash=sha256:cfc35cf3b57b501b890a838bcdc7b7324195e047e92488f1faf9a8c8cbd402a7
+    --hash=sha256:cfc35cf3b57b501b890a838bcdc7b7324195e047e92488f1faf9a8c8cbd402a7 \
+    --hash=sha256:fa5ee343cc3027219662ee99bdf8a6a1c7ce209fa32469bd6123e75262d47847
     # via
     #   accelerate
     #   autogluon-tabular
